@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="namespacegxde" kind="namespace" language="C++">
+    <compoundname>gxde</compoundname>
+    <innernamespace refid="namespacegxde_1_1roller">gxde::roller</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/archive_backend/archive_backend.h" line="25" column="1"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classgxde_1_1roller_1_1core_1_1ArchiveBackend" kind="class" language="C++" prot="public" abstract="yes">
+    <compoundname>gxde::roller::core::ArchiveBackend</compoundname>
+    <derivedcompoundref refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend" prot="public" virt="non-virtual">gxde::roller::core::LibArchiveBackend</derivedcompoundref>
+    <derivedcompoundref refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend" prot="public" virt="non-virtual">gxde::roller::core::SevenZipBackend</derivedcompoundref>
+    <derivedcompoundref refid="classgxde_1_1roller_1_1core_1_1UnrarBackend" prot="public" virt="non-virtual">gxde::roller::core::UnrarBackend</derivedcompoundref>
+    <includes refid="archive__backend_8h" local="no">archive_backend.h</includes>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1a13863bf1cb9aefa3c201a9131bca40ce" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type></type>
+        <definition>virtual gxde::roller::core::ArchiveBackend::~ArchiveBackend</definition>
+        <argsstring>()=default</argsstring>
+        <name>~ArchiveBackend</name>
+        <qualifiedname>gxde::roller::core::ArchiveBackend::~ArchiveBackend</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/archive_backend.h" line="46" column="11"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1a25d1056abe8199ab65a923f79101a5fa" prot="public" static="no" const="yes" explicit="no" inline="no" virt="pure-virtual">
+        <type><ref refid="namespacegxde_1_1roller_1_1core_1a45fe8226cf413abe1f7c2bd4816b4cb7" kindref="member">ArchiveBackendType</ref></type>
+        <definition>virtual ArchiveBackendType gxde::roller::core::ArchiveBackend::GetType</definition>
+        <argsstring>() const =0</argsstring>
+        <name>GetType</name>
+        <qualifiedname>gxde::roller::core::ArchiveBackend::GetType</qualifiedname>
+        <reimplementedby refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend_1a8e37fb3fce3345b3e5fcb27c44108d61">GetType</reimplementedby>
+        <reimplementedby refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1a228df83715e2d4ee5a587fd3c968d96f">GetType</reimplementedby>
+        <reimplementedby refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a18447529c8f3325171a181f2e12611f1">GetType</reimplementedby>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/archive_backend.h" line="48" column="30"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1a3ae0d2d111cb513fc37bc17d13e85781" prot="public" static="no" const="yes" explicit="no" inline="no" virt="pure-virtual">
+        <type>QString</type>
+        <definition>virtual QString gxde::roller::core::ArchiveBackend::GetName</definition>
+        <argsstring>() const =0</argsstring>
+        <name>GetName</name>
+        <qualifiedname>gxde::roller::core::ArchiveBackend::GetName</qualifiedname>
+        <reimplementedby refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend_1a6e5fab4617f7cd87d7550a3fedad3451">GetName</reimplementedby>
+        <reimplementedby refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1a39b496d87dd650bfd8ae2f24e13af55e">GetName</reimplementedby>
+        <reimplementedby refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1ab81e243e9bf089ec9da79040827955d8">GetName</reimplementedby>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/archive_backend.h" line="49" column="19"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1aa6acdc7e3ac5f5f991d8b251c557ba97" prot="public" static="no" const="yes" explicit="no" inline="no" virt="pure-virtual">
+        <type>bool</type>
+        <definition>virtual bool gxde::roller::core::ArchiveBackend::IsAvailable</definition>
+        <argsstring>() const =0</argsstring>
+        <name>IsAvailable</name>
+        <qualifiedname>gxde::roller::core::ArchiveBackend::IsAvailable</qualifiedname>
+        <reimplementedby refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend_1aaa988296c8e4aae6d09a3a6490c99314">IsAvailable</reimplementedby>
+        <reimplementedby refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1ae2ab9ab3215ec2383be3fcbcba516212">IsAvailable</reimplementedby>
+        <reimplementedby refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a920916f0d8ab73d2c267b381b3bd1efb">IsAvailable</reimplementedby>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/archive_backend.h" line="50" column="16"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>The abstract strategy for archive backend. </para>
+    </briefdescription>
+    <detaileddescription>
+<para><simplesect kind="note"><para>This is a simple factory. Their corresponding contrete backends are created separately. </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>gxde::roller::core::ArchiveBackend</label>
+        <link refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend"/>
+      </node>
+      <node id="2">
+        <label>gxde::roller::core::LibArchiveBackend</label>
+        <link refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>gxde::roller::core::SevenZipBackend</label>
+        <link refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>gxde::roller::core::UnrarBackend</label>
+        <link refid="classgxde_1_1roller_1_1core_1_1UnrarBackend"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <location file="src/archive_backend/archive_backend.h" line="44" column="1" bodyfile="src/archive_backend/archive_backend.h" bodystart="44" bodyend="51"/>
+    <listofallmembers>
+      <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1a3ae0d2d111cb513fc37bc17d13e85781" prot="public" virt="pure-virtual"><scope>gxde::roller::core::ArchiveBackend</scope><name>GetName</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1a25d1056abe8199ab65a923f79101a5fa" prot="public" virt="pure-virtual"><scope>gxde::roller::core::ArchiveBackend</scope><name>GetType</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1aa6acdc7e3ac5f5f991d8b251c557ba97" prot="public" virt="pure-virtual"><scope>gxde::roller::core::ArchiveBackend</scope><name>IsAvailable</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1a13863bf1cb9aefa3c201a9131bca40ce" prot="public" virt="virtual"><scope>gxde::roller::core::ArchiveBackend</scope><name>~ArchiveBackend</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

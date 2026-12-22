@@ -1,0 +1,58 @@
+\doxysection{gxde::roller::core Namespace Reference}
+\hypertarget{namespacegxde_1_1roller_1_1core}{}\label{namespacegxde_1_1roller_1_1core}\index{gxde::roller::core@{gxde::roller::core}}
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend}{Archive\+Backend}}
+\begin{DoxyCompactList}\small\item\em The abstract strategy for archive backend. \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory}{Archive\+Backend\+Factory}}
+\begin{DoxyCompactList}\small\item\em The strategy selector that selected backends for different archive files. Here are the strategies: \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1LibArchiveBackend}{Lib\+Archive\+Backend}}
+\begin{DoxyCompactList}\small\item\em The backend that calls for internal libarchive handler. \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1SevenZipBackend}{Seven\+Zip\+Backend}}
+\begin{DoxyCompactList}\small\item\em The backend that calls for internal 7-\/Zip handler. \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend}{Unrar\+Backend}}
+\begin{DoxyCompactList}\small\item\em Backend that invokes the system\textquotesingle{}s non-\/free unrar executable (if installed). \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Enumerations}
+\begin{DoxyCompactItemize}
+\item 
+enum class \doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7}{Archive\+Backend\+Type}} \{ \doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7aa30e55696f1748807a4bac19211e6628}{k\+Seven\+Zip}}
+, \doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7a964627beebdf62c0911672122d2a1e8a}{k\+Unrar}}
+, \doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7a30cae9a12ae83c91085165cdeb0c7576}{k\+Lib\+Archive}}
+ \}
+\begin{DoxyCompactList}\small\item\em The type of the backend used for archive manager in use. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\label{namespacegxde_1_1roller_1_1core_doc-enum-members}
+\Hypertarget{namespacegxde_1_1roller_1_1core_doc-enum-members}
+\doxysubsection{Enumeration Type Documentation}
+\Hypertarget{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7}\index{gxde::roller::core@{gxde::roller::core}!ArchiveBackendType@{ArchiveBackendType}}
+\index{ArchiveBackendType@{ArchiveBackendType}!gxde::roller::core@{gxde::roller::core}}
+\doxysubsubsection{\texorpdfstring{ArchiveBackendType}{ArchiveBackendType}}
+{\footnotesize\ttfamily \label{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7} 
+enum class \doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7}{gxde::\+roller::\+core::\+\+Archive\+Backend\+Type}}\hspace{0.3cm}{\ttfamily [strong]}}
+
+
+
+The type of the backend used for archive manager in use. 
+
+\begin{DoxyEnumFields}[2]{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{kSevenZip@{kSevenZip}!gxde::roller::core@{gxde::roller::core}}
+\index{gxde::roller::core@{gxde::roller::core}!kSevenZip@{kSevenZip}}
+}\Hypertarget{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7aa30e55696f1748807a4bac19211e6628}\label{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7aa30e55696f1748807a4bac19211e6628} 
+k\+Seven\+Zip&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{kUnrar@{kUnrar}!gxde::roller::core@{gxde::roller::core}}
+\index{gxde::roller::core@{gxde::roller::core}!kUnrar@{kUnrar}}
+}\Hypertarget{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7a964627beebdf62c0911672122d2a1e8a}\label{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7a964627beebdf62c0911672122d2a1e8a} 
+k\+Unrar&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{kLibArchive@{kLibArchive}!gxde::roller::core@{gxde::roller::core}}
+\index{gxde::roller::core@{gxde::roller::core}!kLibArchive@{kLibArchive}}
+}\Hypertarget{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7a30cae9a12ae83c91085165cdeb0c7576}\label{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7a30cae9a12ae83c91085165cdeb0c7576} 
+k\+Lib\+Archive&\\
+\hline
+
+\end{DoxyEnumFields}

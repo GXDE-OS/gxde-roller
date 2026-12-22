@@ -1,0 +1,87 @@
+\doxysection{gxde::roller::core::Archive\+Backend Class Reference}
+\hypertarget{classgxde_1_1roller_1_1core_1_1ArchiveBackend}{}\label{classgxde_1_1roller_1_1core_1_1ArchiveBackend}\index{gxde::roller::core::ArchiveBackend@{gxde::roller::core::ArchiveBackend}}
+
+
+The abstract strategy for archive backend.  
+
+
+
+
+{\ttfamily \+\#include $<$archive\+\_\+backend.\+h$>$}
+
+Inheritance diagram for gxde::roller::core::Archive\+Backend:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=1.609195cm]{classgxde_1_1roller_1_1core_1_1ArchiveBackend}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend_a13863bf1cb9aefa3c201a9131bca40ce}{\texorpdfstring{$\sim$}{\string~}\+Archive\+Backend}} ()=default
+\item 
+virtual \doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7}{Archive\+Backend\+Type}} \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend_a25d1056abe8199ab65a923f79101a5fa}{Get\+Type}} () const =0
+\item 
+virtual QString \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend_a3ae0d2d111cb513fc37bc17d13e85781}{Get\+Name}} () const =0
+\item 
+virtual bool \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend_aa6acdc7e3ac5f5f991d8b251c557ba97}{Is\+Available}} () const =0
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+The abstract strategy for archive backend. 
+
+\begin{DoxyNote}{Note}
+This is a simple factory. Their corresponding contrete backends are created separately. 
+\end{DoxyNote}
+
+
+\label{classgxde_1_1roller_1_1core_1_1ArchiveBackend_doc-constructors}
+\Hypertarget{classgxde_1_1roller_1_1core_1_1ArchiveBackend_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classgxde_1_1roller_1_1core_1_1ArchiveBackend_a13863bf1cb9aefa3c201a9131bca40ce}\index{gxde::roller::core::ArchiveBackend@{gxde::roller::core::ArchiveBackend}!````~ArchiveBackend@{\texorpdfstring{$\sim$}{\string~}ArchiveBackend}}
+\index{````~ArchiveBackend@{\texorpdfstring{$\sim$}{\string~}ArchiveBackend}!gxde::roller::core::ArchiveBackend@{gxde::roller::core::ArchiveBackend}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}ArchiveBackend()}{\string~ArchiveBackend()}}
+{\footnotesize\ttfamily \label{classgxde_1_1roller_1_1core_1_1ArchiveBackend_a13863bf1cb9aefa3c201a9131bca40ce} 
+virtual gxde::\+roller::\+core::\+\+Archive\+Backend::\+\texorpdfstring{$\sim$}{\string~}\+Archive\+Backend (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}, {\ttfamily [default]}}
+
+
+
+\label{classgxde_1_1roller_1_1core_1_1ArchiveBackend_doc-func-members}
+\Hypertarget{classgxde_1_1roller_1_1core_1_1ArchiveBackend_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classgxde_1_1roller_1_1core_1_1ArchiveBackend_a3ae0d2d111cb513fc37bc17d13e85781}\index{gxde::roller::core::ArchiveBackend@{gxde::roller::core::ArchiveBackend}!GetName@{GetName}}
+\index{GetName@{GetName}!gxde::roller::core::ArchiveBackend@{gxde::roller::core::ArchiveBackend}}
+\doxysubsubsection{\texorpdfstring{GetName()}{GetName()}}
+{\footnotesize\ttfamily \label{classgxde_1_1roller_1_1core_1_1ArchiveBackend_a3ae0d2d111cb513fc37bc17d13e85781} 
+virtual QString gxde::\+roller::\+core::\+\+Archive\+Backend::\+\+Get\+Name (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a6e5fab4617f7cd87d7550a3fedad3451}{gxde::\+roller::\+core::\+\+Lib\+Archive\+Backend}}, \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1SevenZipBackend_a39b496d87dd650bfd8ae2f24e13af55e}{gxde::\+roller::\+core::\+\+Seven\+Zip\+Backend}}, and \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_ab81e243e9bf089ec9da79040827955d8}{gxde::\+roller::\+core::\+\+Unrar\+Backend}}.
+
+\Hypertarget{classgxde_1_1roller_1_1core_1_1ArchiveBackend_a25d1056abe8199ab65a923f79101a5fa}\index{gxde::roller::core::ArchiveBackend@{gxde::roller::core::ArchiveBackend}!GetType@{GetType}}
+\index{GetType@{GetType}!gxde::roller::core::ArchiveBackend@{gxde::roller::core::ArchiveBackend}}
+\doxysubsubsection{\texorpdfstring{GetType()}{GetType()}}
+{\footnotesize\ttfamily \label{classgxde_1_1roller_1_1core_1_1ArchiveBackend_a25d1056abe8199ab65a923f79101a5fa} 
+virtual \doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7}{Archive\+Backend\+Type}} gxde::\+roller::\+core::\+\+Archive\+Backend::\+\+Get\+Type (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a8e37fb3fce3345b3e5fcb27c44108d61}{gxde::\+roller::\+core::\+\+Lib\+Archive\+Backend}}, \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1SevenZipBackend_a228df83715e2d4ee5a587fd3c968d96f}{gxde::\+roller::\+core::\+\+Seven\+Zip\+Backend}}, and \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_a18447529c8f3325171a181f2e12611f1}{gxde::\+roller::\+core::\+\+Unrar\+Backend}}.
+
+\Hypertarget{classgxde_1_1roller_1_1core_1_1ArchiveBackend_aa6acdc7e3ac5f5f991d8b251c557ba97}\index{gxde::roller::core::ArchiveBackend@{gxde::roller::core::ArchiveBackend}!IsAvailable@{IsAvailable}}
+\index{IsAvailable@{IsAvailable}!gxde::roller::core::ArchiveBackend@{gxde::roller::core::ArchiveBackend}}
+\doxysubsubsection{\texorpdfstring{IsAvailable()}{IsAvailable()}}
+{\footnotesize\ttfamily \label{classgxde_1_1roller_1_1core_1_1ArchiveBackend_aa6acdc7e3ac5f5f991d8b251c557ba97} 
+virtual bool gxde::\+roller::\+core::\+\+Archive\+Backend::\+\+Is\+Available (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_aaa988296c8e4aae6d09a3a6490c99314}{gxde::\+roller::\+core::\+\+Lib\+Archive\+Backend}}, \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1SevenZipBackend_ae2ab9ab3215ec2383be3fcbcba516212}{gxde::\+roller::\+core::\+\+Seven\+Zip\+Backend}}, and \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_a920916f0d8ab73d2c267b381b3bd1efb}{gxde::\+roller::\+core::\+\+Unrar\+Backend}}.
+
+
+
+The documentation for this class was generated from the following file:\begin{DoxyCompactItemize}
+\item 
+src/\+archive\+\_\+backend/\doxymbox{\hyperlink{archive__backend_8h}{archive\+\_\+backend.\+h}}\end{DoxyCompactItemize}

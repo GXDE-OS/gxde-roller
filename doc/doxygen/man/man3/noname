@@ -1,0 +1,39 @@
+.TH "" 3 "Version 1.0.0" "GXDE Roller" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+archive_backend archive_backend_factory archive_backend_factory\&.cc archive_backend_factory\&.h 
+.PP
+libarchive_backend libarchive_backend\&.cc libarchive_backend\&.h 
+.PP
+seven_zip_backend seven_zip_backend\&.cc seven_zip_backend\&.h 
+.PP
+unrar_backend unrar_backend\&.cc unrar_backend\&.h 
+.PP
+archive_backend\&.h 
+.PP
+archive_backend_factory archive_backend_factory\&.cc archive_backend_factory\&.h 
+.PP
+libarchive_backend libarchive_backend\&.cc libarchive_backend\&.h 
+.PP
+seven_zip_backend seven_zip_backend\&.cc seven_zip_backend\&.h 
+.PP
+src archive_backend archive_backend_factory archive_backend_factory\&.cc archive_backend_factory\&.h 
+.PP
+libarchive_backend libarchive_backend\&.cc libarchive_backend\&.h 
+.PP
+seven_zip_backend seven_zip_backend\&.cc seven_zip_backend\&.h 
+.PP
+unrar_backend unrar_backend\&.cc unrar_backend\&.h 
+.PP
+archive_backend\&.h 
+.PP
+translation_loader translation_loader\&.cc translation_loader\&.h 
+.PP
+main\&.cc 
+.PP
+translation_loader translation_loader\&.cc translation_loader\&.h 
+.PP
+unrar_backend unrar_backend\&.cc unrar_backend\&.h 
+.PP
+

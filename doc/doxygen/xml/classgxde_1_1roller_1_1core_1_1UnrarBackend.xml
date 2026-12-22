@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classgxde_1_1roller_1_1core_1_1UnrarBackend" kind="class" language="C++" prot="public" final="yes">
+    <compoundname>gxde::roller::core::UnrarBackend</compoundname>
+    <basecompoundref refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend" prot="public" virt="non-virtual">gxde::roller::core::ArchiveBackend</basecompoundref>
+    <includes refid="unrar__backend_8h" local="no">unrar_backend.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a4df2d486dac09e7ee8954b793c0e6a08" prot="private" static="no" mutable="no">
+        <type>QString</type>
+        <definition>QString gxde::roller::core::UnrarBackend::executable_path_</definition>
+        <argsstring></argsstring>
+        <name>executable_path_</name>
+        <qualifiedname>gxde::roller::core::UnrarBackend::executable_path_</qualifiedname>
+        <briefdescription>
+<para>The executable path of system unrar. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/unrar_backend/unrar_backend.h" line="83" column="11" bodyfile="src/archive_backend/unrar_backend/unrar_backend.h" bodystart="83" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a3c71cd2b2478c5d6b304b310fb3b1d41" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>gxde::roller::core::UnrarBackend::UnrarBackend</definition>
+        <argsstring>(QString executable_path)</argsstring>
+        <name>UnrarBackend</name>
+        <qualifiedname>gxde::roller::core::UnrarBackend::UnrarBackend</qualifiedname>
+        <param>
+          <type>QString</type>
+          <declname>executable_path</declname>
+        </param>
+        <briefdescription>
+<para>The constructor for unrar backend. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>executable_path</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>(QString) The executable path for <computeroutput>unrar</computeroutput>. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/unrar_backend/unrar_backend.h" line="41" column="12" bodyfile="src/archive_backend/unrar_backend/unrar_backend.cc" bodystart="36" bodyend="39"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a12e36afbd89a4e8115a596f10101897e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>gxde::roller::core::UnrarBackend::~UnrarBackend</definition>
+        <argsstring>() override=default</argsstring>
+        <name>~UnrarBackend</name>
+        <qualifiedname>gxde::roller::core::UnrarBackend::~UnrarBackend</qualifiedname>
+        <briefdescription>
+<para>The default destructor for unrar backend. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/unrar_backend/unrar_backend.h" line="46" column="3"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a18447529c8f3325171a181f2e12611f1" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type><ref refid="namespacegxde_1_1roller_1_1core_1a45fe8226cf413abe1f7c2bd4816b4cb7" kindref="member">ArchiveBackendType</ref></type>
+        <definition>ArchiveBackendType gxde::roller::core::UnrarBackend::GetType</definition>
+        <argsstring>() const override</argsstring>
+        <name>GetType</name>
+        <qualifiedname>gxde::roller::core::UnrarBackend::GetType</qualifiedname>
+        <reimplements refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1a25d1056abe8199ab65a923f79101a5fa">GetType</reimplements>
+        <briefdescription>
+<para>Gets the type of the backend. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The type of the backend. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/unrar_backend/unrar_backend.h" line="59" column="22" bodyfile="src/archive_backend/unrar_backend/unrar_backend.cc" bodystart="73" bodyend="75"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1UnrarBackend_1ab81e243e9bf089ec9da79040827955d8" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>QString</type>
+        <definition>QString gxde::roller::core::UnrarBackend::GetName</definition>
+        <argsstring>() const override</argsstring>
+        <name>GetName</name>
+        <qualifiedname>gxde::roller::core::UnrarBackend::GetName</qualifiedname>
+        <reimplements refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1a3ae0d2d111cb513fc37bc17d13e85781">GetName</reimplements>
+        <briefdescription>
+<para>Gets the display name of the backend. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The display name of the backend. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/unrar_backend/unrar_backend.h" line="65" column="11" bodyfile="src/archive_backend/unrar_backend/unrar_backend.cc" bodystart="78" bodyend="80"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a920916f0d8ab73d2c267b381b3bd1efb" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>bool</type>
+        <definition>bool gxde::roller::core::UnrarBackend::IsAvailable</definition>
+        <argsstring>() const override</argsstring>
+        <name>IsAvailable</name>
+        <qualifiedname>gxde::roller::core::UnrarBackend::IsAvailable</qualifiedname>
+        <reimplements refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1aa6acdc7e3ac5f5f991d8b251c557ba97">IsAvailable</reimplements>
+        <briefdescription>
+<para>Returns if the backend is available. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the backend is avaliable, <computeroutput>false</computeroutput> otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/unrar_backend/unrar_backend.h" line="71" column="8" bodyfile="src/archive_backend/unrar_backend/unrar_backend.cc" bodystart="83" bodyend="102"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a43fd1e0e381225b8e7532f369d3e3c4b" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>const QString &amp;</type>
+        <definition>const QString &amp; gxde::roller::core::UnrarBackend::GetExecutablePath</definition>
+        <argsstring>() const</argsstring>
+        <name>GetExecutablePath</name>
+        <qualifiedname>gxde::roller::core::UnrarBackend::GetExecutablePath</qualifiedname>
+        <briefdescription>
+<para>Gets the executable path of system unrar. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The executable path of system unrar. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/unrar_backend/unrar_backend.h" line="77" column="17" bodyfile="src/archive_backend/unrar_backend/unrar_backend.cc" bodystart="105" bodyend="107"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1UnrarBackend_1aae12573a54b6eccbbd7d0282afbf8cc7" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>QString</type>
+        <definition>QString gxde::roller::core::UnrarBackend::FindSystemUnrar</definition>
+        <argsstring>()</argsstring>
+        <name>FindSystemUnrar</name>
+        <qualifiedname>gxde::roller::core::UnrarBackend::FindSystemUnrar</qualifiedname>
+        <briefdescription>
+<para>Gets the path for the system <computeroutput>unrar</computeroutput> ELF. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The path for the system <computeroutput>unrar</computeroutput> executable, or an empty string if not found. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/unrar_backend/unrar_backend.h" line="53" column="18" bodyfile="src/archive_backend/unrar_backend/unrar_backend.cc" bodystart="42" bodyend="70"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Backend that invokes the system&apos;s non-free unrar executable (if installed). </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>gxde::roller::core::ArchiveBackend</label>
+        <link refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend"/>
+      </node>
+      <node id="1">
+        <label>gxde::roller::core::UnrarBackend</label>
+        <link refid="classgxde_1_1roller_1_1core_1_1UnrarBackend"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>gxde::roller::core::ArchiveBackend</label>
+        <link refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend"/>
+      </node>
+      <node id="1">
+        <label>gxde::roller::core::UnrarBackend</label>
+        <link refid="classgxde_1_1roller_1_1core_1_1UnrarBackend"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="src/archive_backend/unrar_backend/unrar_backend.h" line="35" column="1" bodyfile="src/archive_backend/unrar_backend/unrar_backend.h" bodystart="35" bodyend="84"/>
+    <listofallmembers>
+      <member refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a4df2d486dac09e7ee8954b793c0e6a08" prot="private" virt="non-virtual"><scope>gxde::roller::core::UnrarBackend</scope><name>executable_path_</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1aae12573a54b6eccbbd7d0282afbf8cc7" prot="public" virt="non-virtual"><scope>gxde::roller::core::UnrarBackend</scope><name>FindSystemUnrar</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a43fd1e0e381225b8e7532f369d3e3c4b" prot="public" virt="non-virtual"><scope>gxde::roller::core::UnrarBackend</scope><name>GetExecutablePath</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1ab81e243e9bf089ec9da79040827955d8" prot="public" virt="virtual"><scope>gxde::roller::core::UnrarBackend</scope><name>GetName</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a18447529c8f3325171a181f2e12611f1" prot="public" virt="virtual"><scope>gxde::roller::core::UnrarBackend</scope><name>GetType</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a920916f0d8ab73d2c267b381b3bd1efb" prot="public" virt="virtual"><scope>gxde::roller::core::UnrarBackend</scope><name>IsAvailable</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a3c71cd2b2478c5d6b304b310fb3b1d41" prot="public" virt="non-virtual"><scope>gxde::roller::core::UnrarBackend</scope><name>UnrarBackend</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1a13863bf1cb9aefa3c201a9131bca40ce" prot="public" virt="virtual"><scope>gxde::roller::core::UnrarBackend</scope><name>~ArchiveBackend</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a12e36afbd89a4e8115a596f10101897e" prot="public" virt="non-virtual"><scope>gxde::roller::core::UnrarBackend</scope><name>~UnrarBackend</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

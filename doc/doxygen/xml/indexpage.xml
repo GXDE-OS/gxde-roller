@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="indexpage" kind="page">
+    <compoundname>index</compoundname>
+    <title>GXDE Roller</title>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><anchor id="index_1md_README"/></para>
+<sect1 id="index_1autotoc_md1">
+<title>Introduction</title><para>GXDE roller is the compressed file handler for GXDE OS &amp; FlakeShell, aiming to provide lightweight unzipping experience for Linux.</para>
+</sect1>
+<sect1 id="index_1autotoc_md2">
+<title>Tech Stack</title><para>GXDE Roller is bulit with:<itemizedlist>
+<listitem><para>Vendored part:<itemizedlist>
+<listitem><para><bold>7-Zip (w/o the unfree <computeroutput>unrar</computeroutput> part)</bold>: <ulink url="https://github.com/ip7z/7zip.git">https://github.com/ip7z/7zip.git</ulink>.</para>
+</listitem><listitem><para><bold>LibArchive</bold>: <ulink url="https://github.com/libarchive/libarchive.git">https://github.com/libarchive/libarchive.git</ulink>.</para>
+</listitem><listitem><para><bold>Abseil</bold>: <ulink url="https://github.com/abseil/abseil-cpp.git">https://github.com/abseil/abseil-cpp.git</ulink>.</para>
+</listitem></itemizedlist>
+</para>
+</listitem><listitem><para>External building dependencies:<itemizedlist>
+<listitem><para><bold>GXDE Bernese</bold>: <ulink url="https://github.com/GXDE-OS/gxde-bernese">https://github.com/GXDE-OS/gxde-bernese</ulink>.</para>
+</listitem><listitem><para><bold>GXTK7</bold>: <ulink url="https://github.com/GXDE-OS/GXTK7">https://github.com/GXDE-OS/GXTK7</ulink>.</para>
+</listitem></itemizedlist>
+</para>
+</listitem><listitem><para>External runtime dependencie(s):<itemizedlist>
+<listitem><para><bold>Unrar</bold>: <ulink url="https://packages.debian.org/trixie/unrar">https://packages.debian.org/trixie/unrar</ulink>. (OPTIONAL, for better RAR file handling).</para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+</sect1>
+<sect1 id="index_1autotoc_md3">
+<title>License</title><para>GXDE Roller is licensed under <ulink url="./COPYING">GNU GENERAL PUBLIC LICENSE Version 3</ulink>. You may obtain a copy of the license under the <computeroutput>COPYING</computeroutput> section.</para>
+<para>For licenses of all vendored third-party libraries, please refer to lib/README.md. </para>
+</sect1>
+    </detaileddescription>
+    <location file="README.md"/>
+  </compounddef>
+</doxygen>

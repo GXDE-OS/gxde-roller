@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="dir_c1530ed4783d5dcf7a9961f6f966a840" kind="dir">
+    <compoundname>src/archive_backend/seven_zip_backend</compoundname>
+    <innerfile refid="seven__zip__backend_8cc">seven_zip_backend.cc</innerfile>
+    <innerfile refid="seven__zip__backend_8h">seven_zip_backend.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/archive_backend/seven_zip_backend/"/>
+  </compounddef>
+</doxygen>

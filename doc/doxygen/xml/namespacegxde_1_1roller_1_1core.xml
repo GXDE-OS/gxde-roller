@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="namespacegxde_1_1roller_1_1core" kind="namespace" language="C++">
+    <compoundname>gxde::roller::core</compoundname>
+    <innerclass refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend" prot="public">gxde::roller::core::ArchiveBackend</innerclass>
+    <innerclass refid="classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory" prot="public">gxde::roller::core::ArchiveBackendFactory</innerclass>
+    <innerclass refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend" prot="public">gxde::roller::core::LibArchiveBackend</innerclass>
+    <innerclass refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend" prot="public">gxde::roller::core::SevenZipBackend</innerclass>
+    <innerclass refid="classgxde_1_1roller_1_1core_1_1UnrarBackend" prot="public">gxde::roller::core::UnrarBackend</innerclass>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="namespacegxde_1_1roller_1_1core_1a45fe8226cf413abe1f7c2bd4816b4cb7" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>ArchiveBackendType</name>
+        <qualifiedname>gxde::roller::core::ArchiveBackendType</qualifiedname>
+        <enumvalue id="namespacegxde_1_1roller_1_1core_1a45fe8226cf413abe1f7c2bd4816b4cb7aa30e55696f1748807a4bac19211e6628" prot="public">
+          <name>kSevenZip</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacegxde_1_1roller_1_1core_1a45fe8226cf413abe1f7c2bd4816b4cb7a964627beebdf62c0911672122d2a1e8a" prot="public">
+          <name>kUnrar</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacegxde_1_1roller_1_1core_1a45fe8226cf413abe1f7c2bd4816b4cb7a30cae9a12ae83c91085165cdeb0c7576" prot="public">
+          <name>kLibArchive</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>The type of the backend used for archive manager in use. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/archive_backend.h" line="32" column="1" bodyfile="src/archive_backend/archive_backend.h" bodystart="32" bodyend="36"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/archive_backend/archive_backend.h" line="27" column="1"/>
+  </compounddef>
+</doxygen>

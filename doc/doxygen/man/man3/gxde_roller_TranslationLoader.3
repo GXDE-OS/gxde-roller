@@ -1,0 +1,68 @@
+.TH "gxde::roller::TranslationLoader" 3 "Version 1.0.0" "GXDE Roller" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+gxde::roller::TranslationLoader
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <translation_loader\&.h>\fP
+.PP
+Inherits QTranslator\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBTranslationLoader\fP (const QString &file, const \fBLanguageType\fP &fallback_lng)"
+.br
+.ti -1c
+.RI "\fB~TranslationLoader\fP () override=default"
+.br
+.ti -1c
+.RI "QString \fBGetTranslation\fP (const QString &message)"
+.br
+.ti -1c
+.RI "Q_INVOKABLE QString \fBTr\fP (const QString &message)"
+.br
+.ti -1c
+.RI "QString \fBtranslate\fP (const char *context, const char *source_text, const char *disambiguation, int n) const override"
+.br
+.ti -1c
+.RI "bool \fBisEmpty\fP () const override"
+.br
+.in -1c
+.SS "Static Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "static QString \fBGetLocaleSuffix\fP (const \fBLanguageType\fP &type)"
+.br
+.ti -1c
+.RI "static QString \fBGetLocaleDisplayName\fP (const \fBLanguageType\fP &type)"
+.br
+.in -1c
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "gxde::roller::TranslationLoader::TranslationLoader (const QString & file, const \fBLanguageType\fP & fallback_lng)\fR [explicit]\fP"
+
+.SS "gxde::roller::TranslationLoader::~TranslationLoader ()\fR [override]\fP, \fR [default]\fP"
+
+.SH "Member Function Documentation"
+.PP 
+.SS "QString gxde::roller::TranslationLoader::GetLocaleDisplayName (const \fBLanguageType\fP & type)\fR [static]\fP"
+
+.SS "QString gxde::roller::TranslationLoader::GetLocaleSuffix (const \fBLanguageType\fP & type)\fR [static]\fP"
+
+.SS "QString gxde::roller::TranslationLoader::GetTranslation (const QString & message)"
+
+.SS "bool gxde::roller::TranslationLoader::isEmpty () const\fR [override]\fP"
+
+.SS "QString gxde::roller::TranslationLoader::Tr (const QString & message)"
+
+.SS "QString gxde::roller::TranslationLoader::translate (const char * context, const char * source_text, const char * disambiguation, int n) const\fR [override]\fP"
+
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for GXDE Roller from the source code\&.

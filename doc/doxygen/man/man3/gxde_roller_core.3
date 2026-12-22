@@ -1,0 +1,58 @@
+.TH "gxde::roller::core" 3 "Version 1.0.0" "GXDE Roller" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+gxde::roller::core
+.SH SYNOPSIS
+.br
+.PP
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "class \fBArchiveBackend\fP"
+.br
+.RI "The abstract strategy for archive backend\&. "
+.ti -1c
+.RI "class \fBArchiveBackendFactory\fP"
+.br
+.RI "The strategy selector that selected backends for different archive files\&. Here are the strategies: "
+.ti -1c
+.RI "class \fBLibArchiveBackend\fP"
+.br
+.RI "The backend that calls for internal libarchive handler\&. "
+.ti -1c
+.RI "class \fBSevenZipBackend\fP"
+.br
+.RI "The backend that calls for internal 7-Zip handler\&. "
+.ti -1c
+.RI "class \fBUnrarBackend\fP"
+.br
+.RI "Backend that invokes the system's non-free unrar executable (if installed)\&. "
+.in -1c
+.SS "Enumerations"
+
+.in +1c
+.ti -1c
+.RI "enum class \fBArchiveBackendType\fP { \fBkSevenZip\fP, \fBkUnrar\fP, \fBkLibArchive\fP }"
+.br
+.RI "The type of the backend used for archive manager in use\&. "
+.in -1c
+.SH "Enumeration Type Documentation"
+.PP 
+.SS "enum class \fBgxde::roller::core::ArchiveBackendType\fP\fR [strong]\fP"
+
+.PP
+The type of the backend used for archive manager in use\&. 
+.PP
+\fBEnumerator\fP
+.in +1c
+.TP
+\f(BIkSevenZip \fP
+.TP
+\f(BIkUnrar \fP
+.TP
+\f(BIkLibArchive \fP
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for GXDE Roller from the source code\&.

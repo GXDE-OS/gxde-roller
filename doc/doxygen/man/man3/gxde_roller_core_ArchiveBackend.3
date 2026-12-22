@@ -1,0 +1,63 @@
+.TH "gxde::roller::core::ArchiveBackend" 3 "Version 1.0.0" "GXDE Roller" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+gxde::roller::core::ArchiveBackend \- The abstract strategy for archive backend\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <archive_backend\&.h>\fP
+.PP
+Inherited by \fBgxde::roller::core::LibArchiveBackend\fP, \fBgxde::roller::core::SevenZipBackend\fP, and \fBgxde::roller::core::UnrarBackend\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "virtual \fB~ArchiveBackend\fP ()=default"
+.br
+.ti -1c
+.RI "virtual \fBArchiveBackendType\fP \fBGetType\fP () const =0"
+.br
+.ti -1c
+.RI "virtual QString \fBGetName\fP () const =0"
+.br
+.ti -1c
+.RI "virtual bool \fBIsAvailable\fP () const =0"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+The abstract strategy for archive backend\&. 
+
+
+.PP
+\fBNote\fP
+.RS 4
+This is a simple factory\&. Their corresponding contrete backends are created separately\&. 
+.RE
+.PP
+
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "virtual gxde::roller::core::ArchiveBackend::~ArchiveBackend ()\fR [virtual]\fP, \fR [default]\fP"
+
+.SH "Member Function Documentation"
+.PP 
+.SS "virtual QString gxde::roller::core::ArchiveBackend::GetName () const\fR [pure virtual]\fP"
+
+.PP
+Implemented in \fBgxde::roller::core::LibArchiveBackend\fP, \fBgxde::roller::core::SevenZipBackend\fP, and \fBgxde::roller::core::UnrarBackend\fP\&.
+.SS "virtual \fBArchiveBackendType\fP gxde::roller::core::ArchiveBackend::GetType () const\fR [pure virtual]\fP"
+
+.PP
+Implemented in \fBgxde::roller::core::LibArchiveBackend\fP, \fBgxde::roller::core::SevenZipBackend\fP, and \fBgxde::roller::core::UnrarBackend\fP\&.
+.SS "virtual bool gxde::roller::core::ArchiveBackend::IsAvailable () const\fR [pure virtual]\fP"
+
+.PP
+Implemented in \fBgxde::roller::core::LibArchiveBackend\fP, \fBgxde::roller::core::SevenZipBackend\fP, and \fBgxde::roller::core::UnrarBackend\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for GXDE Roller from the source code\&.

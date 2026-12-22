@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="libarchive__backend_8h" kind="file" language="C++">
+    <compoundname>libarchive_backend.h</compoundname>
+    <includes refid="archive__backend_8h" local="yes">src/archive_backend/archive_backend.h</includes>
+    <includedby refid="archive__backend__factory_8cc" local="yes">src/archive_backend/archive_backend_factory/archive_backend_factory.cc</includedby>
+    <includedby refid="libarchive__backend_8cc" local="yes">src/archive_backend/libarchive_backend/libarchive_backend.cc</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>src/archive_backend/archive_backend.h</label>
+        <link refid="archive__backend_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/archive_backend/libarchive_backend/libarchive_backend.h</label>
+        <link refid="libarchive__backend_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>QString</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>src/archive_backend/archive_backend_factory/archive_backend_factory.cc</label>
+        <link refid="archive__backend__factory_8cc"/>
+      </node>
+      <node id="3">
+        <label>src/archive_backend/libarchive_backend/libarchive_backend.cc</label>
+        <link refid="libarchive__backend_8cc"/>
+      </node>
+      <node id="1">
+        <label>src/archive_backend/libarchive_backend/libarchive_backend.h</label>
+        <link refid="libarchive__backend_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend" prot="public">gxde::roller::core::LibArchiveBackend</innerclass>
+    <innernamespace refid="namespacegxde">gxde</innernamespace>
+    <innernamespace refid="namespacegxde_1_1roller">gxde::roller</innernamespace>
+    <innernamespace refid="namespacegxde_1_1roller_1_1core">gxde::roller::core</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>2026<sp/>CharOfString<sp/>&lt;root@charofstring.cc&gt;</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>This<sp/>program<sp/>is<sp/>free<sp/>software:<sp/>you<sp/>can<sp/>redistribute<sp/>it<sp/>and/or<sp/>modify<sp/>it<sp/>under</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>the<sp/>terms<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>as<sp/>published<sp/>by<sp/>the<sp/>Free<sp/>Software</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>Foundation,<sp/>either<sp/>version<sp/>3<sp/>of<sp/>the<sp/>License,<sp/>or<sp/>(at<sp/>your<sp/>option)<sp/>any<sp/>later</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>version.</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>This<sp/>program<sp/>is<sp/>distributed<sp/>in<sp/>the<sp/>hope<sp/>that<sp/>it<sp/>will<sp/>be<sp/>useful,<sp/>but<sp/>WITHOUT</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>ANY<sp/>WARRANTY;<sp/>without<sp/>even<sp/>the<sp/>implied<sp/>warranty<sp/>of<sp/>MERCHANTABILITY<sp/>or<sp/>FITNESS</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE.<sp/>See<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>for<sp/>more</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>details.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>You<sp/>should<sp/>have<sp/>received<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>along<sp/>with</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*<sp/>this<sp/>program.<sp/>If<sp/>not,<sp/>see<sp/>&lt;https://www.gnu.org/licenses/&gt;.</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*<sp/>----------------------------------------------------------------------------</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>The<sp/>backend<sp/>that<sp/>calls<sp/>for<sp/>internal<sp/>libarchive<sp/>handler.</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>SRC_ARCHIVE_BACKEND_LIBARCHIVE_BACKEND_LIBARCHIVE_BACKEND_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SRC_ARCHIVE_BACKEND_LIBARCHIVE_BACKEND_LIBARCHIVE_BACKEND_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="archive__backend_8h" kindref="compound">src/archive_backend/archive_backend.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="namespacegxde" kindref="compound">gxde</ref><sp/>{</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="namespacegxde_1_1roller" kindref="compound">roller</ref><sp/>{</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="namespacegxde_1_1roller_1_1core" kindref="compound">core</ref><sp/>{</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Fallback<sp/>backend<sp/>backed<sp/>by<sp/>the<sp/>vendored<sp/>libarchive,<sp/>used<sp/>for<sp/>RAR<sp/>archives</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="comment">//<sp/>when<sp/>the<sp/>system<sp/>unrar<sp/>executable<sp/>is<sp/>unavailable.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend_1a5fcde66ec380782a4ec224467e289b5c" kindref="member">LibArchiveBackend</ref><sp/>final<sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend" kindref="compound">ArchiveBackend</ref><sp/>{</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><ref refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend_1a5fcde66ec380782a4ec224467e289b5c" kindref="member">LibArchiveBackend</ref>();</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><ref refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend_1a5fcde66ec380782a4ec224467e289b5c" kindref="member">~LibArchiveBackend</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal"><sp/>=<sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><ref refid="namespacegxde_1_1roller_1_1core_1a45fe8226cf413abe1f7c2bd4816b4cb7" kindref="member">ArchiveBackendType</ref><sp/><ref refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend_1a8e37fb3fce3345b3e5fcb27c44108d61" kindref="member">GetType</ref>()<sp/></highlight><highlight class="keyword">const<sp/>override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/>QString<sp/><ref refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend_1a6e5fab4617f7cd87d7550a3fedad3451" kindref="member">GetName</ref>()<sp/></highlight><highlight class="keyword">const<sp/>override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend_1aaa988296c8e4aae6d09a3a6490c99314" kindref="member">IsAvailable</ref>()<sp/></highlight><highlight class="keyword">const<sp/>override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="67"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal">}<sp/><sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>core</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal">}<sp/><sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>roller</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal">}<sp/><sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>gxde</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/><sp/></highlight><highlight class="comment">//<sp/>SRC_ARCHIVE_BACKEND_LIBARCHIVE_BACKEND_LIBARCHIVE_BACKEND_H_</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/archive_backend/libarchive_backend/libarchive_backend.h"/>
+  </compounddef>
+</doxygen>

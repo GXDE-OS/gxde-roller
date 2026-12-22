@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory" kind="class" language="C++" prot="public">
+    <compoundname>gxde::roller::core::ArchiveBackendFactory</compoundname>
+    <includes refid="archive__backend__factory_8h" local="no">archive_backend_factory.h</includes>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory_1a34b9052045aa8cc511256b3cca83c74a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>gxde::roller::core::ArchiveBackendFactory::ArchiveBackendFactory</definition>
+        <argsstring>()=delete</argsstring>
+        <name>ArchiveBackendFactory</name>
+        <qualifiedname>gxde::roller::core::ArchiveBackendFactory::ArchiveBackendFactory</qualifiedname>
+        <briefdescription>
+<para>We prohibit you to call the constructor of this class because this is a factory class. You shall call the <computeroutput><ref refid="classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory_1a370ec0da4a6b3d004b17dfab66087691" kindref="member">Create()</ref></computeroutput> function instead. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/archive_backend_factory/archive_backend_factory.h" line="51" column="3"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory_1a370ec0da4a6b3d004b17dfab66087691" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::unique_ptr&lt; <ref refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend" kindref="compound">ArchiveBackend</ref> &gt;</type>
+        <definition>std::unique_ptr&lt; ArchiveBackend &gt; gxde::roller::core::ArchiveBackendFactory::Create</definition>
+        <argsstring>(const QString &amp;archive_path)</argsstring>
+        <name>Create</name>
+        <qualifiedname>gxde::roller::core::ArchiveBackendFactory::Create</qualifiedname>
+        <param>
+          <type>const QString &amp;</type>
+          <declname>archive_path</declname>
+        </param>
+        <briefdescription>
+<para>Creates the backend selected for the archive file. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>archive_path</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>(QString) The path for the archive file. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A unique pointer to the backend selected for the archive file. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/archive_backend_factory/archive_backend_factory.h" line="58" column="26" bodyfile="src/archive_backend/archive_backend_factory/archive_backend_factory.cc" bodystart="85" bodyend="109"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory_1a3d160483bb17564382b221afe3888a84" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="namespacegxde_1_1roller_1_1core_1a45fe8226cf413abe1f7c2bd4816b4cb7" kindref="member">ArchiveBackendType</ref></type>
+        <definition>ArchiveBackendType gxde::roller::core::ArchiveBackendFactory::SelectBackendType</definition>
+        <argsstring>(const QString &amp;archive_path)</argsstring>
+        <name>SelectBackendType</name>
+        <qualifiedname>gxde::roller::core::ArchiveBackendFactory::SelectBackendType</qualifiedname>
+        <param>
+          <type>const QString &amp;</type>
+          <declname>archive_path</declname>
+        </param>
+        <briefdescription>
+<para>Gets the type of the backend selected for the archive file. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>archive_path</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>(QString) The path for the archive file. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The type of the backend selected for the archive file. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/archive_backend_factory/archive_backend_factory.h" line="65" column="29" bodyfile="src/archive_backend/archive_backend_factory/archive_backend_factory.cc" bodystart="112" bodyend="115"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory_1ad3a326628d0590af88050bdc706c0786" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool gxde::roller::core::ArchiveBackendFactory::IsRarArchive</definition>
+        <argsstring>(const QString &amp;archive_path)</argsstring>
+        <name>IsRarArchive</name>
+        <qualifiedname>gxde::roller::core::ArchiveBackendFactory::IsRarArchive</qualifiedname>
+        <param>
+          <type>const QString &amp;</type>
+          <declname>archive_path</declname>
+        </param>
+        <briefdescription>
+<para>Returns if the file is a RAR archive. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>archive_path</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>(QString) The path for the archive file. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><computeroutput>true</computeroutput> if the file is a RAR archive, <computeroutput>false</computeroutput> otherwise. </para>
+</simplesect>
+<simplesect kind="note"><para>Checks the RAR4 and RAR5 magic signatures first, then falls back to the <computeroutput></computeroutput>.rar suffix if the file cannot be inspected. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/archive_backend_factory/archive_backend_factory.h" line="74" column="15" bodyfile="src/archive_backend/archive_backend_factory/archive_backend_factory.cc" bodystart="118" bodyend="143"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>The strategy selector that selected backends for different archive files. Here are the strategies: </para>
+    </briefdescription>
+    <detaileddescription>
+<para><itemizedlist>
+<listitem><para>Non-RAR file: <computeroutput><ref refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend" kindref="compound">gxde::roller::core::SevenZipBackend</ref></computeroutput>.</para>
+</listitem><listitem><para>RAR file, and non-free unrar is available on system: <computeroutput><ref refid="classgxde_1_1roller_1_1core_1_1UnrarBackend" kindref="compound">gxde::roller::core::UnrarBackend</ref></computeroutput>.</para>
+</listitem><listitem><para>RAR file, and non-free unrar is NOT available on system: <computeroutput><ref refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend" kindref="compound">gxde::roller::core::LibArchiveBackend</ref></computeroutput>. <simplesect kind="note"><para>This is implemented via a simple factory. You may found corresponding concerete classes in the above class mentioned. </para>
+</simplesect>
+</para>
+</listitem></itemizedlist>
+</para>
+    </detaileddescription>
+    <location file="src/archive_backend/archive_backend_factory/archive_backend_factory.h" line="44" column="1" bodyfile="src/archive_backend/archive_backend_factory/archive_backend_factory.h" bodystart="44" bodyend="75"/>
+    <listofallmembers>
+      <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory_1a34b9052045aa8cc511256b3cca83c74a" prot="public" virt="non-virtual"><scope>gxde::roller::core::ArchiveBackendFactory</scope><name>ArchiveBackendFactory</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory_1a370ec0da4a6b3d004b17dfab66087691" prot="public" virt="non-virtual"><scope>gxde::roller::core::ArchiveBackendFactory</scope><name>Create</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory_1ad3a326628d0590af88050bdc706c0786" prot="public" virt="non-virtual"><scope>gxde::roller::core::ArchiveBackendFactory</scope><name>IsRarArchive</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory_1a3d160483bb17564382b221afe3888a84" prot="public" virt="non-virtual"><scope>gxde::roller::core::ArchiveBackendFactory</scope><name>SelectBackendType</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

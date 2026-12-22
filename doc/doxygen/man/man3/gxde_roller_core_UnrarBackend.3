@@ -1,0 +1,143 @@
+.TH "gxde::roller::core::UnrarBackend" 3 "Version 1.0.0" "GXDE Roller" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+gxde::roller::core::UnrarBackend \- Backend that invokes the system's non-free unrar executable (if installed)\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <unrar_backend\&.h>\fP
+.PP
+Inherits \fBgxde::roller::core::ArchiveBackend\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBUnrarBackend\fP (QString executable_path)"
+.br
+.RI "The constructor for unrar backend\&. "
+.ti -1c
+.RI "\fB~UnrarBackend\fP () override=default"
+.br
+.RI "The default destructor for unrar backend\&. "
+.ti -1c
+.RI "\fBArchiveBackendType\fP \fBGetType\fP () const override"
+.br
+.RI "Gets the type of the backend\&. "
+.ti -1c
+.RI "QString \fBGetName\fP () const override"
+.br
+.RI "Gets the display name of the backend\&. "
+.ti -1c
+.RI "bool \fBIsAvailable\fP () const override"
+.br
+.RI "Returns if the backend is available\&. "
+.ti -1c
+.RI "const QString & \fBGetExecutablePath\fP () const"
+.br
+.RI "Gets the executable path of system unrar\&. "
+.in -1c
+
+Public Member Functions inherited from \fBgxde::roller::core::ArchiveBackend\fP
+.in +1c
+.ti -1c
+.RI "virtual \fB~ArchiveBackend\fP ()=default"
+.br
+.in -1c
+.SS "Static Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "static QString \fBFindSystemUnrar\fP ()"
+.br
+.RI "Gets the path for the system \fRunrar\fP ELF\&. "
+.in -1c
+.SH "Detailed Description"
+.PP 
+Backend that invokes the system's non-free unrar executable (if installed)\&. 
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "gxde::roller::core::UnrarBackend::UnrarBackend (QString executable_path)\fR [explicit]\fP"
+
+.PP
+The constructor for unrar backend\&. 
+.PP
+\fBParameters\fP
+.RS 4
+\fIexecutable_path\fP (QString) The executable path for \fRunrar\fP\&. 
+.RE
+.PP
+
+.SS "gxde::roller::core::UnrarBackend::~UnrarBackend ()\fR [override]\fP, \fR [default]\fP"
+
+.PP
+The default destructor for unrar backend\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "QString gxde::roller::core::UnrarBackend::FindSystemUnrar ()\fR [static]\fP"
+
+.PP
+Gets the path for the system \fRunrar\fP ELF\&. 
+.PP
+\fBReturns\fP
+.RS 4
+The path for the system \fRunrar\fP executable, or an empty string if not found\&. 
+.RE
+.PP
+
+.SS "const QString & gxde::roller::core::UnrarBackend::GetExecutablePath () const"
+
+.PP
+Gets the executable path of system unrar\&. 
+.PP
+\fBReturns\fP
+.RS 4
+The executable path of system unrar\&. 
+.RE
+.PP
+
+.SS "QString gxde::roller::core::UnrarBackend::GetName () const\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Gets the display name of the backend\&. 
+.PP
+\fBReturns\fP
+.RS 4
+The display name of the backend\&. 
+.RE
+.PP
+
+.PP
+Implements \fBgxde::roller::core::ArchiveBackend\fP\&.
+.SS "\fBArchiveBackendType\fP gxde::roller::core::UnrarBackend::GetType () const\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Gets the type of the backend\&. 
+.PP
+\fBReturns\fP
+.RS 4
+The type of the backend\&. 
+.RE
+.PP
+
+.PP
+Implements \fBgxde::roller::core::ArchiveBackend\fP\&.
+.SS "bool gxde::roller::core::UnrarBackend::IsAvailable () const\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Returns if the backend is available\&. 
+.PP
+\fBReturns\fP
+.RS 4
+\fRtrue\fP if the backend is avaliable, \fRfalse\fP otherwise\&. 
+.RE
+.PP
+
+.PP
+Implements \fBgxde::roller::core::ArchiveBackend\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for GXDE Roller from the source code\&.

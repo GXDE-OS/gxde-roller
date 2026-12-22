@@ -45,7 +45,7 @@ class LibArchiveBackend final : public ArchiveBackend {
   /**
    * @brief The destructor of libarchive backend.
    */
-  ~LibArchiveBackend() override = default;
+  ~LibArchiveBackend();
 
   /**
    * @brief Get the type of the current backend.

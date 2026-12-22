@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.18.0" xml:lang="en-US">
+  <compound refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend" kind="class"><name>gxde::roller::core::ArchiveBackend</name>
+    <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1a13863bf1cb9aefa3c201a9131bca40ce" kind="function"><name>~ArchiveBackend</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1a25d1056abe8199ab65a923f79101a5fa" kind="function"><name>GetType</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1a3ae0d2d111cb513fc37bc17d13e85781" kind="function"><name>GetName</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1aa6acdc7e3ac5f5f991d8b251c557ba97" kind="function"><name>IsAvailable</name></member>
+  </compound>
+  <compound refid="classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory" kind="class"><name>gxde::roller::core::ArchiveBackendFactory</name>
+    <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory_1a34b9052045aa8cc511256b3cca83c74a" kind="function"><name>ArchiveBackendFactory</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory_1a370ec0da4a6b3d004b17dfab66087691" kind="function"><name>Create</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory_1a3d160483bb17564382b221afe3888a84" kind="function"><name>SelectBackendType</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackendFactory_1ad3a326628d0590af88050bdc706c0786" kind="function"><name>IsRarArchive</name></member>
+  </compound>
+  <compound refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend" kind="class"><name>gxde::roller::core::LibArchiveBackend</name>
+    <member refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend_1a5fcde66ec380782a4ec224467e289b5c" kind="function"><name>LibArchiveBackend</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend_1a2700b68ee1b53e6ef6d468ff0212ab19" kind="function"><name>~LibArchiveBackend</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend_1a8e37fb3fce3345b3e5fcb27c44108d61" kind="function"><name>GetType</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend_1a6e5fab4617f7cd87d7550a3fedad3451" kind="function"><name>GetName</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1LibArchiveBackend_1aaa988296c8e4aae6d09a3a6490c99314" kind="function"><name>IsAvailable</name></member>
+  </compound>
+  <compound refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend" kind="class"><name>gxde::roller::core::SevenZipBackend</name>
+    <member refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1a198161c600369c5b509a28af866b7636" kind="function"><name>SevenZipBackend</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1a489d8eb03e9ddc6d66757ddeb15ff3d3" kind="function"><name>~SevenZipBackend</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1a228df83715e2d4ee5a587fd3c968d96f" kind="function"><name>GetType</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1a39b496d87dd650bfd8ae2f24e13af55e" kind="function"><name>GetName</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1ae2ab9ab3215ec2383be3fcbcba516212" kind="function"><name>IsAvailable</name></member>
+  </compound>
+  <compound refid="classgxde_1_1roller_1_1TranslationLoader" kind="class"><name>gxde::roller::TranslationLoader</name>
+    <member refid="classgxde_1_1roller_1_1TranslationLoader_1aa55f4128eba03942d510221e4db0f614" kind="variable"><name>fallback_lng_</name></member>
+    <member refid="classgxde_1_1roller_1_1TranslationLoader_1ad931998bd91f658dc6835db9339038cf" kind="variable"><name>current_lng_</name></member>
+    <member refid="classgxde_1_1roller_1_1TranslationLoader_1a1604504ef723531518cc7407aafc167c" kind="variable"><name>translation_</name></member>
+    <member refid="classgxde_1_1roller_1_1TranslationLoader_1ae2753eb377529fdbce65361f4ca67570" kind="function"><name>TranslationLoader</name></member>
+    <member refid="classgxde_1_1roller_1_1TranslationLoader_1aa65923c9d4cad227790eb51037335246" kind="function"><name>~TranslationLoader</name></member>
+    <member refid="classgxde_1_1roller_1_1TranslationLoader_1ad25e739eae5c1473f6c4fd105b1b3115" kind="function"><name>GetTranslation</name></member>
+    <member refid="classgxde_1_1roller_1_1TranslationLoader_1a7384ceb0d837d1bfd3e472b650b54dc6" kind="function"><name>Tr</name></member>
+    <member refid="classgxde_1_1roller_1_1TranslationLoader_1a102c5b37bda75ccc28ea72d95f70afab" kind="function"><name>translate</name></member>
+    <member refid="classgxde_1_1roller_1_1TranslationLoader_1a532588ecc7118293414f9074677d69c9" kind="function"><name>isEmpty</name></member>
+    <member refid="classgxde_1_1roller_1_1TranslationLoader_1abe827a69ec77a0191e300dd68482a0da" kind="function"><name>GetLocaleSuffix</name></member>
+    <member refid="classgxde_1_1roller_1_1TranslationLoader_1a472088fbfd74dd452f6798ed773ec811" kind="function"><name>GetLocaleDisplayName</name></member>
+    <member refid="classgxde_1_1roller_1_1TranslationLoader_1af232862e4cdb430b3fa23f2d1538629b" kind="function"><name>RecordCurrentLanguage</name></member>
+    <member refid="classgxde_1_1roller_1_1TranslationLoader_1a3a5e5f52a9925a3d74f2141370b75248" kind="function"><name>FindTranslation</name></member>
+  </compound>
+  <compound refid="classgxde_1_1roller_1_1core_1_1UnrarBackend" kind="class"><name>gxde::roller::core::UnrarBackend</name>
+    <member refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a4df2d486dac09e7ee8954b793c0e6a08" kind="variable"><name>executable_path_</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a3c71cd2b2478c5d6b304b310fb3b1d41" kind="function"><name>UnrarBackend</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a12e36afbd89a4e8115a596f10101897e" kind="function"><name>~UnrarBackend</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a18447529c8f3325171a181f2e12611f1" kind="function"><name>GetType</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1ab81e243e9bf089ec9da79040827955d8" kind="function"><name>GetName</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a920916f0d8ab73d2c267b381b3bd1efb" kind="function"><name>IsAvailable</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1a43fd1e0e381225b8e7532f369d3e3c4b" kind="function"><name>GetExecutablePath</name></member>
+    <member refid="classgxde_1_1roller_1_1core_1_1UnrarBackend_1aae12573a54b6eccbbd7d0282afbf8cc7" kind="function"><name>FindSystemUnrar</name></member>
+  </compound>
+  <compound refid="namespacegxde" kind="namespace"><name>gxde</name>
+  </compound>
+  <compound refid="namespacegxde_1_1roller" kind="namespace"><name>gxde::roller</name>
+    <member refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207d" kind="enum"><name>LanguageType</name></member>
+    <member refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207dac7a675dbb9e908e1af8f5fcfa356cec5" kind="enumvalue"><name>kArSa</name></member>
+    <member refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da27f2536bae71ae9ea3823a4a856515f5" kind="enumvalue"><name>kEnUs</name></member>
+    <member refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da7c1b72e79ead0d08ec11708f41137325" kind="enumvalue"><name>kEsEs</name></member>
+    <member refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207daf37d809e84b0850165ab4694985b13ef" kind="enumvalue"><name>kFrFr</name></member>
+    <member refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207dade3953b3e870f58b6a41402b214b1843" kind="enumvalue"><name>kJaJp</name></member>
+    <member refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207daefb4fd057e8b176c7bcba8abbf92f2d3" kind="enumvalue"><name>kKoKr</name></member>
+    <member refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da547ba925afa5a66c64fe675af8939800" kind="enumvalue"><name>kRuRu</name></member>
+    <member refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da5353abfdab1857ba264ab23556862254" kind="enumvalue"><name>kZhCn</name></member>
+    <member refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da1c6cbe7d288abd32847669261866289d" kind="enumvalue"><name>kZhHk</name></member>
+  </compound>
+  <compound refid="namespacegxde_1_1roller_1_1core" kind="namespace"><name>gxde::roller::core</name>
+    <member refid="namespacegxde_1_1roller_1_1core_1a45fe8226cf413abe1f7c2bd4816b4cb7" kind="enum"><name>ArchiveBackendType</name></member>
+    <member refid="namespacegxde_1_1roller_1_1core_1a45fe8226cf413abe1f7c2bd4816b4cb7aa30e55696f1748807a4bac19211e6628" kind="enumvalue"><name>kSevenZip</name></member>
+    <member refid="namespacegxde_1_1roller_1_1core_1a45fe8226cf413abe1f7c2bd4816b4cb7a964627beebdf62c0911672122d2a1e8a" kind="enumvalue"><name>kUnrar</name></member>
+    <member refid="namespacegxde_1_1roller_1_1core_1a45fe8226cf413abe1f7c2bd4816b4cb7a30cae9a12ae83c91085165cdeb0c7576" kind="enumvalue"><name>kLibArchive</name></member>
+  </compound>
+  <compound refid="namespacegxde_1_1roller_1_1core_1_1_0d217361077251266076123250303102324316145157175217" kind="namespace"><name>gxde::roller::core::@217361077251266076123250303102324316145157175217</name>
+  </compound>
+  <compound refid="README_8md" kind="file"><name>README.md</name>
+  </compound>
+  <compound refid="archive__backend_8h" kind="file"><name>archive_backend.h</name>
+  </compound>
+  <compound refid="archive__backend__factory_8cc" kind="file"><name>archive_backend_factory.cc</name>
+  </compound>
+  <compound refid="archive__backend__factory_8h" kind="file"><name>archive_backend_factory.h</name>
+  </compound>
+  <compound refid="libarchive__backend_8cc" kind="file"><name>libarchive_backend.cc</name>
+  </compound>
+  <compound refid="libarchive__backend_8h" kind="file"><name>libarchive_backend.h</name>
+  </compound>
+  <compound refid="seven__zip__backend_8cc" kind="file"><name>seven_zip_backend.cc</name>
+  </compound>
+  <compound refid="seven__zip__backend_8h" kind="file"><name>seven_zip_backend.h</name>
+  </compound>
+  <compound refid="unrar__backend_8cc" kind="file"><name>unrar_backend.cc</name>
+  </compound>
+  <compound refid="unrar__backend_8h" kind="file"><name>unrar_backend.h</name>
+  </compound>
+  <compound refid="main_8cc" kind="file"><name>main.cc</name>
+    <member refid="main_8cc_1a0ddf1224851353fc92bfbff6f499fa97" kind="function"><name>main</name></member>
+  </compound>
+  <compound refid="translation__loader_8cc" kind="file"><name>translation_loader.cc</name>
+  </compound>
+  <compound refid="translation__loader_8h" kind="file"><name>translation_loader.h</name>
+  </compound>
+  <compound refid="dir_4b208f91503ba281fef15bd89bce88de" kind="dir"><name>src/archive_backend</name>
+  </compound>
+  <compound refid="dir_b46a154214a156cffa894d3abc6ec80c" kind="dir"><name>src/archive_backend/archive_backend_factory</name>
+  </compound>
+  <compound refid="dir_e2f6241ff6a871d359eb29a8e3b87406" kind="dir"><name>src/archive_backend/libarchive_backend</name>
+  </compound>
+  <compound refid="dir_c1530ed4783d5dcf7a9961f6f966a840" kind="dir"><name>src/archive_backend/seven_zip_backend</name>
+  </compound>
+  <compound refid="dir_68267d1309a1af8e8297ef4c3efbcdba" kind="dir"><name>src</name>
+  </compound>
+  <compound refid="dir_600f162df571ef0ba04283ed0f1833f2" kind="dir"><name>src/translation_loader</name>
+  </compound>
+  <compound refid="dir_275b2401093f5ea0cd485b444ead3acc" kind="dir"><name>src/archive_backend/unrar_backend</name>
+  </compound>
+  <compound refid="indexpage" kind="page"><name>index</name>
+  </compound>
+</doxygenindex>

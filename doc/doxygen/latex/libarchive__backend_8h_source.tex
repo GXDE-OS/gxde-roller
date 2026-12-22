@@ -1,0 +1,54 @@
+\doxysection{libarchive\+\_\+backend.\+h}
+\hypertarget{libarchive__backend_8h_source}{}\label{libarchive__backend_8h_source}\index{src/archive\_backend/libarchive\_backend/libarchive\_backend.h@{src/archive\_backend/libarchive\_backend/libarchive\_backend.h}}
+\doxymbox{\hyperlink{libarchive__backend_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00002\ \textcolor{comment}{\ *\ Copyright\ (C)\ 2026\ CharOfString\ <root@charofstring.cc>}}
+\DoxyCodeLine{00003\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00004\ \textcolor{comment}{\ *\ This\ program\ is\ free\ software:\ you\ can\ redistribute\ it\ and/or\ modify\ it\ under}}
+\DoxyCodeLine{00005\ \textcolor{comment}{\ *\ the\ terms\ of\ the\ GNU\ General\ Public\ License\ as\ published\ by\ the\ Free\ Software}}
+\DoxyCodeLine{00006\ \textcolor{comment}{\ *\ Foundation,\ either\ version\ 3\ of\ the\ License,\ or\ (at\ your\ option)\ any\ later}}
+\DoxyCodeLine{00007\ \textcolor{comment}{\ *\ version.}}
+\DoxyCodeLine{00008\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00009\ \textcolor{comment}{\ *\ This\ program\ is\ distributed\ in\ the\ hope\ that\ it\ will\ be\ useful,\ but\ WITHOUT}}
+\DoxyCodeLine{00010\ \textcolor{comment}{\ *\ ANY\ WARRANTY;\ without\ even\ the\ implied\ warranty\ of\ MERCHANTABILITY\ or\ FITNESS}}
+\DoxyCodeLine{00011\ \textcolor{comment}{\ *\ FOR\ A\ PARTICULAR\ PURPOSE.\ See\ the\ GNU\ General\ Public\ License\ for\ more}}
+\DoxyCodeLine{00012\ \textcolor{comment}{\ *\ details.}}
+\DoxyCodeLine{00013\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00014\ \textcolor{comment}{\ *\ You\ should\ have\ received\ a\ copy\ of\ the\ GNU\ General\ Public\ License\ along\ with}}
+\DoxyCodeLine{00015\ \textcolor{comment}{\ *\ this\ program.\ If\ not,\ see\ <https://www.gnu.org/licenses/>.}}
+\DoxyCodeLine{00016\ \textcolor{comment}{\ *\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00017\ \textcolor{comment}{\ *\ The\ backend\ that\ calls\ for\ internal\ libarchive\ handler.}}
+\DoxyCodeLine{00018\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#ifndef\ SRC\_ARCHIVE\_BACKEND\_LIBARCHIVE\_BACKEND\_LIBARCHIVE\_BACKEND\_H\_}}
+\DoxyCodeLine{00021\ \textcolor{preprocessor}{\#define\ SRC\_ARCHIVE\_BACKEND\_LIBARCHIVE\_BACKEND\_LIBARCHIVE\_BACKEND\_H\_}}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{archive__backend_8h}{src/archive\_backend/archive\_backend.h}}"{}}}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacegxde}{gxde}}\ \{}
+\DoxyCodeLine{00026\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacegxde_1_1roller}{roller}}\ \{}
+\DoxyCodeLine{00027\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core}{core}}\ \{}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00029\ \textcolor{comment}{//\ Fallback\ backend\ backed\ by\ the\ vendored\ libarchive,\ used\ for\ RAR\ archives}}
+\DoxyCodeLine{00030\ \textcolor{comment}{//\ when\ the\ system\ unrar\ executable\ is\ unavailable.}}
+\DoxyCodeLine{00038\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a5fcde66ec380782a4ec224467e289b5c}{LibArchiveBackend}}\ final\ :\ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend}{ArchiveBackend}}\ \{}
+\DoxyCodeLine{00039\ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00043\ \ \ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a5fcde66ec380782a4ec224467e289b5c}{LibArchiveBackend}}();}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00048\ \ \ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a5fcde66ec380782a4ec224467e289b5c}{\string~LibArchiveBackend}}()\ \textcolor{keyword}{override}\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00054\ \ \ \doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7}{ArchiveBackendType}}\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a8e37fb3fce3345b3e5fcb27c44108d61}{GetType}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00060\ \ \ QString\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a6e5fab4617f7cd87d7550a3fedad3451}{GetName}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00066\ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_aaa988296c8e4aae6d09a3a6490c99314}{IsAvailable}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00067\ \};}
+\DoxyCodeLine{00068\ }
+\DoxyCodeLine{00069\ \}\ \ \textcolor{comment}{//\ namespace\ core}}
+\DoxyCodeLine{00070\ \}\ \ \textcolor{comment}{//\ namespace\ roller}}
+\DoxyCodeLine{00071\ \}\ \ \textcolor{comment}{//\ namespace\ gxde}}
+\DoxyCodeLine{00072\ }
+\DoxyCodeLine{00073\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ SRC\_ARCHIVE\_BACKEND\_LIBARCHIVE\_BACKEND\_LIBARCHIVE\_BACKEND\_H\_}}
+
+\end{DoxyCode}

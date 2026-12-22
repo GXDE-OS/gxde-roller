@@ -1,0 +1,61 @@
+\doxysection{unrar\+\_\+backend.\+h}
+\hypertarget{unrar__backend_8h_source}{}\label{unrar__backend_8h_source}\index{src/archive\_backend/unrar\_backend/unrar\_backend.h@{src/archive\_backend/unrar\_backend/unrar\_backend.h}}
+\doxymbox{\hyperlink{unrar__backend_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00002\ \textcolor{comment}{\ *\ Copyright\ (C)\ 2026\ CharOfString\ <root@charofstring.cc>}}
+\DoxyCodeLine{00003\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00004\ \textcolor{comment}{\ *\ This\ program\ is\ free\ software:\ you\ can\ redistribute\ it\ and/or\ modify\ it\ under}}
+\DoxyCodeLine{00005\ \textcolor{comment}{\ *\ the\ terms\ of\ the\ GNU\ General\ Public\ License\ as\ published\ by\ the\ Free\ Software}}
+\DoxyCodeLine{00006\ \textcolor{comment}{\ *\ Foundation,\ either\ version\ 3\ of\ the\ License,\ or\ (at\ your\ option)\ any\ later}}
+\DoxyCodeLine{00007\ \textcolor{comment}{\ *\ version.}}
+\DoxyCodeLine{00008\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00009\ \textcolor{comment}{\ *\ This\ program\ is\ distributed\ in\ the\ hope\ that\ it\ will\ be\ useful,\ but\ WITHOUT}}
+\DoxyCodeLine{00010\ \textcolor{comment}{\ *\ ANY\ WARRANTY;\ without\ even\ the\ implied\ warranty\ of\ MERCHANTABILITY\ or\ FITNESS}}
+\DoxyCodeLine{00011\ \textcolor{comment}{\ *\ FOR\ A\ PARTICULAR\ PURPOSE.\ See\ the\ GNU\ General\ Public\ License\ for\ more}}
+\DoxyCodeLine{00012\ \textcolor{comment}{\ *\ details.}}
+\DoxyCodeLine{00013\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00014\ \textcolor{comment}{\ *\ You\ should\ have\ received\ a\ copy\ of\ the\ GNU\ General\ Public\ License\ along\ with}}
+\DoxyCodeLine{00015\ \textcolor{comment}{\ *\ this\ program.\ If\ not,\ see\ <https://www.gnu.org/licenses/>.}}
+\DoxyCodeLine{00016\ \textcolor{comment}{\ *\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00017\ \textcolor{comment}{\ *\ The\ backend\ that\ calls\ for\ external\ (non-\/free)\ unrar.}}
+\DoxyCodeLine{00018\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#ifndef\ SRC\_ARCHIVE\_BACKEND\_UNRAR\_BACKEND\_UNRAR\_BACKEND\_H\_}}
+\DoxyCodeLine{00021\ \textcolor{preprocessor}{\#define\ SRC\_ARCHIVE\_BACKEND\_UNRAR\_BACKEND\_UNRAR\_BACKEND\_H\_}}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \textcolor{preprocessor}{\#include\ <QString>}}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{archive__backend_8h}{src/archive\_backend/archive\_backend.h}}"{}}}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacegxde}{gxde}}\ \{}
+\DoxyCodeLine{00028\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacegxde_1_1roller}{roller}}\ \{}
+\DoxyCodeLine{00029\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core}{core}}\ \{}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00035\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_a3c71cd2b2478c5d6b304b310fb3b1d41}{UnrarBackend}}\ final\ :\ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend}{ArchiveBackend}}\ \{}
+\DoxyCodeLine{00036\ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00041\ \ \ \textcolor{keyword}{explicit}\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_a3c71cd2b2478c5d6b304b310fb3b1d41}{UnrarBackend}}(QString\ executable\_path);}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00046\ \ \ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_a12e36afbd89a4e8115a596f10101897e}{\string~UnrarBackend}}()\ \textcolor{keyword}{override}\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00053\ \ \ \textcolor{keyword}{static}\ QString\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_aae12573a54b6eccbbd7d0282afbf8cc7}{FindSystemUnrar}}();}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00059\ \ \ \doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7}{ArchiveBackendType}}\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_a18447529c8f3325171a181f2e12611f1}{GetType}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00065\ \ \ QString\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_ab81e243e9bf089ec9da79040827955d8}{GetName}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00066\ }
+\DoxyCodeLine{00071\ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_a920916f0d8ab73d2c267b381b3bd1efb}{IsAvailable}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00072\ }
+\DoxyCodeLine{00077\ \ \ \textcolor{keyword}{const}\ QString\&\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_a43fd1e0e381225b8e7532f369d3e3c4b}{GetExecutablePath}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00078\ }
+\DoxyCodeLine{00079\ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00083\ \ \ QString\ executable\_path\_;}
+\DoxyCodeLine{00084\ \};}
+\DoxyCodeLine{00085\ }
+\DoxyCodeLine{00086\ \}\ \ \textcolor{comment}{//\ namespace\ core}}
+\DoxyCodeLine{00087\ \}\ \ \textcolor{comment}{//\ namespace\ roller}}
+\DoxyCodeLine{00088\ \}\ \ \textcolor{comment}{//\ namespace\ gxde}}
+\DoxyCodeLine{00089\ }
+\DoxyCodeLine{00090\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ SRC\_ARCHIVE\_BACKEND\_UNRAR\_BACKEND\_UNRAR\_BACKEND\_H\_}}
+
+\end{DoxyCode}

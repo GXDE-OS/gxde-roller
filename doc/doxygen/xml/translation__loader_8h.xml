@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="translation__loader_8h" kind="file" language="C++">
+    <compoundname>translation_loader.h</compoundname>
+    <includes local="no">optional</includes>
+    <includes local="no">QLocale</includes>
+    <includes local="no">QObject</includes>
+    <includes local="no">QSettings</includes>
+    <includes local="no">QString</includes>
+    <includes local="no">QTranslator</includes>
+    <includes local="no">QWidget</includes>
+    <includedby refid="main_8cc" local="yes">src/main.cc</includedby>
+    <includedby refid="translation__loader_8cc" local="yes">src/translation_loader/translation_loader.cc</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>src/translation_loader/translation_loader.h</label>
+        <link refid="translation__loader_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>QLocale</label>
+      </node>
+      <node id="4">
+        <label>QObject</label>
+      </node>
+      <node id="5">
+        <label>QSettings</label>
+      </node>
+      <node id="6">
+        <label>QString</label>
+      </node>
+      <node id="7">
+        <label>QTranslator</label>
+      </node>
+      <node id="8">
+        <label>QWidget</label>
+      </node>
+      <node id="2">
+        <label>optional</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>src/main.cc</label>
+        <link refid="main_8cc"/>
+      </node>
+      <node id="3">
+        <label>src/translation_loader/translation_loader.cc</label>
+        <link refid="translation__loader_8cc"/>
+      </node>
+      <node id="1">
+        <label>src/translation_loader/translation_loader.h</label>
+        <link refid="translation__loader_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="classgxde_1_1roller_1_1TranslationLoader" prot="public">gxde::roller::TranslationLoader</innerclass>
+    <innernamespace refid="namespacegxde">gxde</innernamespace>
+    <innernamespace refid="namespacegxde_1_1roller">gxde::roller</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>CharOfString<sp/>&lt;root@charofstring.cc&gt;</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>This<sp/>program<sp/>is<sp/>free<sp/>software:<sp/>you<sp/>can<sp/>redistribute<sp/>it<sp/>and/or<sp/>modify</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>it<sp/>under<sp/>the<sp/>terms<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>as<sp/>published<sp/>by</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>the<sp/>Free<sp/>Software<sp/>Foundation,<sp/>either<sp/>version<sp/>3<sp/>of<sp/>the<sp/>License,<sp/>or</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>(at<sp/>your<sp/>option)<sp/>any<sp/>later<sp/>version.</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>This<sp/>program<sp/>is<sp/>distributed<sp/>in<sp/>the<sp/>hope<sp/>that<sp/>it<sp/>will<sp/>be<sp/>useful,</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>but<sp/>WITHOUT<sp/>ANY<sp/>WARRANTY;<sp/>without<sp/>even<sp/>the<sp/>implied<sp/>warranty<sp/>of</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>MERCHANTABILITY<sp/>or<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE.<sp/><sp/>See<sp/>the</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>GNU<sp/>General<sp/>Public<sp/>License<sp/>for<sp/>more<sp/>details.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>You<sp/>should<sp/>have<sp/>received<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>GNU<sp/>General<sp/>Public<sp/>License</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*<sp/>along<sp/>with<sp/>this<sp/>program.<sp/><sp/>If<sp/>not,<sp/>see<sp/>&lt;https://www.gnu.org/licenses/&gt;.</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>SRC_TRANSLATION_LOADER_TRANSLATION_LOADER_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SRC_TRANSLATION_LOADER_TRANSLATION_LOADER_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;optional&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;QLocale&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;QObject&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;QSettings&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;QString&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;QTranslator&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;QWidget&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="namespacegxde" kindref="compound">gxde</ref><sp/>{</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="namespacegxde_1_1roller" kindref="compound">roller</ref><sp/>{</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207d" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">enum<sp/>class</highlight><highlight class="normal"><sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207d" kindref="member">LanguageType</ref><sp/>{</highlight></codeline>
+<codeline lineno="34" refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207dac7a675dbb9e908e1af8f5fcfa356cec5" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207dac7a675dbb9e908e1af8f5fcfa356cec5" kindref="member">kArSa</ref>,<sp/><sp/></highlight><highlight class="comment">//<sp/>Arabic,<sp/>right-to-left.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da27f2536bae71ae9ea3823a4a856515f5" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da27f2536bae71ae9ea3823a4a856515f5" kindref="member">kEnUs</ref>,<sp/><sp/></highlight><highlight class="comment">//<sp/>English.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da7c1b72e79ead0d08ec11708f41137325" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da7c1b72e79ead0d08ec11708f41137325" kindref="member">kEsEs</ref>,<sp/><sp/></highlight><highlight class="comment">//<sp/>Spanish.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37" refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207daf37d809e84b0850165ab4694985b13ef" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207daf37d809e84b0850165ab4694985b13ef" kindref="member">kFrFr</ref>,<sp/><sp/></highlight><highlight class="comment">//<sp/>French.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207dade3953b3e870f58b6a41402b214b1843" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207dade3953b3e870f58b6a41402b214b1843" kindref="member">kJaJp</ref>,<sp/><sp/></highlight><highlight class="comment">//<sp/>Japanese.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39" refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207daefb4fd057e8b176c7bcba8abbf92f2d3" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207daefb4fd057e8b176c7bcba8abbf92f2d3" kindref="member">kKoKr</ref>,<sp/><sp/></highlight><highlight class="comment">//<sp/>Korean.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da547ba925afa5a66c64fe675af8939800" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da547ba925afa5a66c64fe675af8939800" kindref="member">kRuRu</ref>,<sp/><sp/></highlight><highlight class="comment">//<sp/>Russian.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41" refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da5353abfdab1857ba264ab23556862254" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da5353abfdab1857ba264ab23556862254" kindref="member">kZhCn</ref>,<sp/><sp/></highlight><highlight class="comment">//<sp/>Chinese<sp/>(Simplified).</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da1c6cbe7d288abd32847669261866289d" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da1c6cbe7d288abd32847669261866289d" kindref="member">kZhHk</ref>,<sp/><sp/></highlight><highlight class="comment">//<sp/>Chinese<sp/>(Traditional).</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="classgxde_1_1roller_1_1TranslationLoader" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classgxde_1_1roller_1_1TranslationLoader_1ae2753eb377529fdbce65361f4ca67570" kindref="member">TranslationLoader</ref><sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>QTranslator<sp/>{</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/>Q_OBJECT</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">explicit</highlight><highlight class="normal"><sp/><ref refid="classgxde_1_1roller_1_1TranslationLoader_1ae2753eb377529fdbce65361f4ca67570" kindref="member">TranslationLoader</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>QString&amp;<sp/>file,</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207d" kindref="member">LanguageType</ref>&amp;<sp/>fallback_lng);</highlight></codeline>
+<codeline lineno="51" refid="classgxde_1_1roller_1_1TranslationLoader_1aa65923c9d4cad227790eb51037335246" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="classgxde_1_1roller_1_1TranslationLoader_1aa65923c9d4cad227790eb51037335246" kindref="member">~TranslationLoader</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal"><sp/>=<sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>QString<sp/><ref refid="classgxde_1_1roller_1_1TranslationLoader_1abe827a69ec77a0191e300dd68482a0da" kindref="member">GetLocaleSuffix</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207d" kindref="member">LanguageType</ref>&amp;<sp/>type);</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>QString<sp/><ref refid="classgxde_1_1roller_1_1TranslationLoader_1a472088fbfd74dd452f6798ed773ec811" kindref="member">GetLocaleDisplayName</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207d" kindref="member">LanguageType</ref>&amp;<sp/>type);</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/>QString<sp/><ref refid="classgxde_1_1roller_1_1TranslationLoader_1ad25e739eae5c1473f6c4fd105b1b3115" kindref="member">GetTranslation</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>QString&amp;<sp/>message);</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/>Q_INVOKABLE<sp/>QString<sp/><ref refid="classgxde_1_1roller_1_1TranslationLoader_1a7384ceb0d837d1bfd3e472b650b54dc6" kindref="member">Tr</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>QString&amp;<sp/>message);</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/>QString<sp/><ref refid="classgxde_1_1roller_1_1TranslationLoader_1a102c5b37bda75ccc28ea72d95f70afab" kindref="member">translate</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>context,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>source_text,</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>disambiguation,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>n)<sp/></highlight><highlight class="keyword">const<sp/>override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classgxde_1_1roller_1_1TranslationLoader_1a532588ecc7118293414f9074677d69c9" kindref="member">isEmpty</ref>()<sp/></highlight><highlight class="keyword">const<sp/>override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>RecordCurrentLanguage(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>QLocale&amp;<sp/>locale);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/>std::optional&lt;QString&gt;<sp/>FindTranslation(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>QString&amp;<sp/>message,</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207d" kindref="member">LanguageType</ref>&amp;<sp/>lng)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207d" kindref="member">LanguageType</ref><sp/>fallback_lng_<sp/>=<sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da27f2536bae71ae9ea3823a4a856515f5" kindref="member">LanguageType::kEnUs</ref>;</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207d" kindref="member">LanguageType</ref><sp/>current_lng_<sp/>=<sp/><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da27f2536bae71ae9ea3823a4a856515f5" kindref="member">LanguageType::kEnUs</ref>;</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/>QSettings*<sp/>translation_<sp/>=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="70"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal">}<sp/><sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>roller</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal">}<sp/><sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>gxde</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/><sp/></highlight><highlight class="comment">//<sp/>SRC_TRANSLATION_LOADER_TRANSLATION_LOADER_H_</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="src/translation_loader/translation_loader.h"/>
+  </compounddef>
+</doxygen>

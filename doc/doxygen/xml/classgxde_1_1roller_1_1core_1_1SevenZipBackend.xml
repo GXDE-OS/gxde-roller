@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classgxde_1_1roller_1_1core_1_1SevenZipBackend" kind="class" language="C++" prot="public" final="yes">
+    <compoundname>gxde::roller::core::SevenZipBackend</compoundname>
+    <basecompoundref refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend" prot="public" virt="non-virtual">gxde::roller::core::ArchiveBackend</basecompoundref>
+    <includes refid="seven__zip__backend_8h" local="no">seven_zip_backend.h</includes>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1a198161c600369c5b509a28af866b7636" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>gxde::roller::core::SevenZipBackend::SevenZipBackend</definition>
+        <argsstring>()</argsstring>
+        <name>SevenZipBackend</name>
+        <qualifiedname>gxde::roller::core::SevenZipBackend::SevenZipBackend</qualifiedname>
+        <briefdescription>
+<para>The constructor for the 7-Zip backend. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/seven_zip_backend/seven_zip_backend.h" line="41" column="12" bodyfile="src/archive_backend/seven_zip_backend/seven_zip_backend.cc" bodystart="29" bodyend="31"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1a489d8eb03e9ddc6d66757ddeb15ff3d3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>gxde::roller::core::SevenZipBackend::~SevenZipBackend</definition>
+        <argsstring>()</argsstring>
+        <name>~SevenZipBackend</name>
+        <qualifiedname>gxde::roller::core::SevenZipBackend::~SevenZipBackend</qualifiedname>
+        <briefdescription>
+<para>The destructor for the 7-Zip backend. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/seven_zip_backend/seven_zip_backend.h" line="46" column="3" bodyfile="src/archive_backend/seven_zip_backend/seven_zip_backend.cc" bodystart="34" bodyend="36"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1a228df83715e2d4ee5a587fd3c968d96f" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type><ref refid="namespacegxde_1_1roller_1_1core_1a45fe8226cf413abe1f7c2bd4816b4cb7" kindref="member">ArchiveBackendType</ref></type>
+        <definition>ArchiveBackendType gxde::roller::core::SevenZipBackend::GetType</definition>
+        <argsstring>() const override</argsstring>
+        <name>GetType</name>
+        <qualifiedname>gxde::roller::core::SevenZipBackend::GetType</qualifiedname>
+        <reimplements refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1a25d1056abe8199ab65a923f79101a5fa">GetType</reimplements>
+        <briefdescription>
+<para>Get the type of the current backend. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The type of the current backend. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/seven_zip_backend/seven_zip_backend.h" line="52" column="22" bodyfile="src/archive_backend/seven_zip_backend/seven_zip_backend.cc" bodystart="39" bodyend="41"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1a39b496d87dd650bfd8ae2f24e13af55e" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>QString</type>
+        <definition>QString gxde::roller::core::SevenZipBackend::GetName</definition>
+        <argsstring>() const override</argsstring>
+        <name>GetName</name>
+        <qualifiedname>gxde::roller::core::SevenZipBackend::GetName</qualifiedname>
+        <reimplements refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1a3ae0d2d111cb513fc37bc17d13e85781">GetName</reimplements>
+        <briefdescription>
+<para>Gets the display string of the current backend type. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The display string of the current backend type. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/seven_zip_backend/seven_zip_backend.h" line="58" column="11" bodyfile="src/archive_backend/seven_zip_backend/seven_zip_backend.cc" bodystart="44" bodyend="46"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1ae2ab9ab3215ec2383be3fcbcba516212" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>bool</type>
+        <definition>bool gxde::roller::core::SevenZipBackend::IsAvailable</definition>
+        <argsstring>() const override</argsstring>
+        <name>IsAvailable</name>
+        <qualifiedname>gxde::roller::core::SevenZipBackend::IsAvailable</qualifiedname>
+        <reimplements refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1aa6acdc7e3ac5f5f991d8b251c557ba97">IsAvailable</reimplements>
+        <briefdescription>
+<para>Returns if the backend is available. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para><computeroutput>true</computeroutput> if the backend is avaliable, <computeroutput>false</computeroutput> otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/archive_backend/seven_zip_backend/seven_zip_backend.h" line="64" column="8" bodyfile="src/archive_backend/seven_zip_backend/seven_zip_backend.cc" bodystart="49" bodyend="51"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>The backend that calls for internal 7-Zip handler. </para>
+    </briefdescription>
+    <detaileddescription>
+<para><simplesect kind="note"><para>For the integrated 7-Zip integration, the non-free unrar parts has been removed. If you want to use the non-free unrar part, you should install unrar in your system yourself and call the <computeroutput><ref refid="classgxde_1_1roller_1_1core_1_1UnrarBackend" kindref="compound">gxde::roller::core::UnrarBackend</ref></computeroutput>. </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>gxde::roller::core::ArchiveBackend</label>
+        <link refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend"/>
+      </node>
+      <node id="1">
+        <label>gxde::roller::core::SevenZipBackend</label>
+        <link refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>gxde::roller::core::ArchiveBackend</label>
+        <link refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend"/>
+      </node>
+      <node id="1">
+        <label>gxde::roller::core::SevenZipBackend</label>
+        <link refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="src/archive_backend/seven_zip_backend/seven_zip_backend.h" line="36" column="1" bodyfile="src/archive_backend/seven_zip_backend/seven_zip_backend.h" bodystart="36" bodyend="65"/>
+    <listofallmembers>
+      <member refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1a39b496d87dd650bfd8ae2f24e13af55e" prot="public" virt="virtual"><scope>gxde::roller::core::SevenZipBackend</scope><name>GetName</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1a228df83715e2d4ee5a587fd3c968d96f" prot="public" virt="virtual"><scope>gxde::roller::core::SevenZipBackend</scope><name>GetType</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1ae2ab9ab3215ec2383be3fcbcba516212" prot="public" virt="virtual"><scope>gxde::roller::core::SevenZipBackend</scope><name>IsAvailable</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1a198161c600369c5b509a28af866b7636" prot="public" virt="non-virtual"><scope>gxde::roller::core::SevenZipBackend</scope><name>SevenZipBackend</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1ArchiveBackend_1a13863bf1cb9aefa3c201a9131bca40ce" prot="public" virt="virtual"><scope>gxde::roller::core::SevenZipBackend</scope><name>~ArchiveBackend</name></member>
+      <member refid="classgxde_1_1roller_1_1core_1_1SevenZipBackend_1a489d8eb03e9ddc6d66757ddeb15ff3d3" prot="public" virt="non-virtual"><scope>gxde::roller::core::SevenZipBackend</scope><name>~SevenZipBackend</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

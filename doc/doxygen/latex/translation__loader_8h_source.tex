@@ -1,0 +1,81 @@
+\doxysection{translation\+\_\+loader.\+h}
+\hypertarget{translation__loader_8h_source}{}\label{translation__loader_8h_source}\index{src/translation\_loader/translation\_loader.h@{src/translation\_loader/translation\_loader.h}}
+\doxymbox{\hyperlink{translation__loader_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00002\ \textcolor{comment}{\ *\ Copyright\ (C)\ CharOfString\ <root@charofstring.cc>}}
+\DoxyCodeLine{00003\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00004\ \textcolor{comment}{\ *\ This\ program\ is\ free\ software:\ you\ can\ redistribute\ it\ and/or\ modify}}
+\DoxyCodeLine{00005\ \textcolor{comment}{\ *\ it\ under\ the\ terms\ of\ the\ GNU\ General\ Public\ License\ as\ published\ by}}
+\DoxyCodeLine{00006\ \textcolor{comment}{\ *\ the\ Free\ Software\ Foundation,\ either\ version\ 3\ of\ the\ License,\ or}}
+\DoxyCodeLine{00007\ \textcolor{comment}{\ *\ (at\ your\ option)\ any\ later\ version.}}
+\DoxyCodeLine{00008\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00009\ \textcolor{comment}{\ *\ This\ program\ is\ distributed\ in\ the\ hope\ that\ it\ will\ be\ useful,}}
+\DoxyCodeLine{00010\ \textcolor{comment}{\ *\ but\ WITHOUT\ ANY\ WARRANTY;\ without\ even\ the\ implied\ warranty\ of}}
+\DoxyCodeLine{00011\ \textcolor{comment}{\ *\ MERCHANTABILITY\ or\ FITNESS\ FOR\ A\ PARTICULAR\ PURPOSE.\ \ See\ the}}
+\DoxyCodeLine{00012\ \textcolor{comment}{\ *\ GNU\ General\ Public\ License\ for\ more\ details.}}
+\DoxyCodeLine{00013\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00014\ \textcolor{comment}{\ *\ You\ should\ have\ received\ a\ copy\ of\ the\ GNU\ General\ Public\ License}}
+\DoxyCodeLine{00015\ \textcolor{comment}{\ *\ along\ with\ this\ program.\ \ If\ not,\ see\ <https://www.gnu.org/licenses/>.}}
+\DoxyCodeLine{00016\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00018\ \textcolor{preprocessor}{\#ifndef\ SRC\_TRANSLATION\_LOADER\_TRANSLATION\_LOADER\_H\_}}
+\DoxyCodeLine{00019\ \textcolor{preprocessor}{\#define\ SRC\_TRANSLATION\_LOADER\_TRANSLATION\_LOADER\_H\_}}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \textcolor{preprocessor}{\#include\ <optional>}}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \textcolor{preprocessor}{\#include\ <QLocale>}}
+\DoxyCodeLine{00024\ \textcolor{preprocessor}{\#include\ <QObject>}}
+\DoxyCodeLine{00025\ \textcolor{preprocessor}{\#include\ <QSettings>}}
+\DoxyCodeLine{00026\ \textcolor{preprocessor}{\#include\ <QString>}}
+\DoxyCodeLine{00027\ \textcolor{preprocessor}{\#include\ <QTranslator>}}
+\DoxyCodeLine{00028\ \textcolor{preprocessor}{\#include\ <QWidget>}}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacegxde}{gxde}}\ \{}
+\DoxyCodeLine{00031\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacegxde_1_1roller}{roller}}\ \{}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \textcolor{keyword}{enum\ class}\ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207d}{LanguageType}}\ \{}
+\DoxyCodeLine{00034\ \ \ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207dac7a675dbb9e908e1af8f5fcfa356cec5}{kArSa}},\ \ \textcolor{comment}{//\ Arabic,\ right-\/to-\/left.}}
+\DoxyCodeLine{00035\ \ \ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207da27f2536bae71ae9ea3823a4a856515f5}{kEnUs}},\ \ \textcolor{comment}{//\ English.}}
+\DoxyCodeLine{00036\ \ \ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207da7c1b72e79ead0d08ec11708f41137325}{kEsEs}},\ \ \textcolor{comment}{//\ Spanish.}}
+\DoxyCodeLine{00037\ \ \ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207daf37d809e84b0850165ab4694985b13ef}{kFrFr}},\ \ \textcolor{comment}{//\ French.}}
+\DoxyCodeLine{00038\ \ \ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207dade3953b3e870f58b6a41402b214b1843}{kJaJp}},\ \ \textcolor{comment}{//\ Japanese.}}
+\DoxyCodeLine{00039\ \ \ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207daefb4fd057e8b176c7bcba8abbf92f2d3}{kKoKr}},\ \ \textcolor{comment}{//\ Korean.}}
+\DoxyCodeLine{00040\ \ \ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207da547ba925afa5a66c64fe675af8939800}{kRuRu}},\ \ \textcolor{comment}{//\ Russian.}}
+\DoxyCodeLine{00041\ \ \ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207da5353abfdab1857ba264ab23556862254}{kZhCn}},\ \ \textcolor{comment}{//\ Chinese\ (Simplified).}}
+\DoxyCodeLine{00042\ \ \ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207da1c6cbe7d288abd32847669261866289d}{kZhHk}},\ \ \textcolor{comment}{//\ Chinese\ (Traditional).}}
+\DoxyCodeLine{00043\ \};}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classgxde_1_1roller_1_1TranslationLoader_ae2753eb377529fdbce65361f4ca67570}{TranslationLoader}}\ :\ \textcolor{keyword}{public}\ QTranslator\ \{}
+\DoxyCodeLine{00046\ \ \ Q\_OBJECT}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00048\ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00049\ \ \ \textcolor{keyword}{explicit}\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1TranslationLoader_ae2753eb377529fdbce65361f4ca67570}{TranslationLoader}}(\textcolor{keyword}{const}\ QString\&\ file,}
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207d}{LanguageType}}\&\ fallback\_lng);}
+\DoxyCodeLine{00051\ \ \ \doxymbox{\hyperlink{classgxde_1_1roller_1_1TranslationLoader_aa65923c9d4cad227790eb51037335246}{\string~TranslationLoader}}()\ \textcolor{keyword}{override}\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00053\ \ \ \textcolor{keyword}{static}\ QString\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1TranslationLoader_abe827a69ec77a0191e300dd68482a0da}{GetLocaleSuffix}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207d}{LanguageType}}\&\ type);}
+\DoxyCodeLine{00054\ \ \ \textcolor{keyword}{static}\ QString\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1TranslationLoader_a472088fbfd74dd452f6798ed773ec811}{GetLocaleDisplayName}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207d}{LanguageType}}\&\ type);}
+\DoxyCodeLine{00055\ \ \ QString\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1TranslationLoader_ad25e739eae5c1473f6c4fd105b1b3115}{GetTranslation}}(\textcolor{keyword}{const}\ QString\&\ message);}
+\DoxyCodeLine{00056\ \ \ Q\_INVOKABLE\ QString\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1TranslationLoader_a7384ceb0d837d1bfd3e472b650b54dc6}{Tr}}(\textcolor{keyword}{const}\ QString\&\ message);}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00058\ \ \ QString\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1TranslationLoader_a102c5b37bda75ccc28ea72d95f70afab}{translate}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ context,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ source\_text,}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ disambiguation,\ \textcolor{keywordtype}{int}\ n)\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00060\ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1TranslationLoader_a532588ecc7118293414f9074677d69c9}{isEmpty}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00062\ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00063\ \ \ \textcolor{keywordtype}{void}\ RecordCurrentLanguage(\textcolor{keyword}{const}\ QLocale\&\ locale);}
+\DoxyCodeLine{00064\ \ \ std::optional<QString>\ FindTranslation(\textcolor{keyword}{const}\ QString\&\ message,}
+\DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207d}{LanguageType}}\&\ lng)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00066\ }
+\DoxyCodeLine{00067\ \ \ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207d}{LanguageType}}\ fallback\_lng\_\ =\ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207da27f2536bae71ae9ea3823a4a856515f5}{LanguageType::kEnUs}};}
+\DoxyCodeLine{00068\ \ \ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207d}{LanguageType}}\ current\_lng\_\ =\ \doxymbox{\hyperlink{namespacegxde_1_1roller_a1b76c000381705405a3621a0232b207da27f2536bae71ae9ea3823a4a856515f5}{LanguageType::kEnUs}};}
+\DoxyCodeLine{00069\ \ \ QSettings*\ translation\_\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00070\ \};}
+\DoxyCodeLine{00071\ }
+\DoxyCodeLine{00072\ \}\ \ \textcolor{comment}{//\ namespace\ roller}}
+\DoxyCodeLine{00073\ \}\ \ \textcolor{comment}{//\ namespace\ gxde}}
+\DoxyCodeLine{00074\ }
+\DoxyCodeLine{00075\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ SRC\_TRANSLATION\_LOADER\_TRANSLATION\_LOADER\_H\_}}
+
+\end{DoxyCode}

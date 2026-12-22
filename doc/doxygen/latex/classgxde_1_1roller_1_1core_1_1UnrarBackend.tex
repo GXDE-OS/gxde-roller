@@ -1,0 +1,163 @@
+\doxysection{gxde::roller::core::Unrar\+Backend Class Reference}
+\hypertarget{classgxde_1_1roller_1_1core_1_1UnrarBackend}{}\label{classgxde_1_1roller_1_1core_1_1UnrarBackend}\index{gxde::roller::core::UnrarBackend@{gxde::roller::core::UnrarBackend}}
+
+
+Backend that invokes the system\textquotesingle{}s non-\/free unrar executable (if installed).  
+
+
+
+
+{\ttfamily \+\#include $<$unrar\+\_\+backend.\+h$>$}
+
+Inheritance diagram for gxde::roller::core::Unrar\+Backend:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classgxde_1_1roller_1_1core_1_1UnrarBackend}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_a3c71cd2b2478c5d6b304b310fb3b1d41}{Unrar\+Backend}} (QString executable\+\_\+path)
+\begin{DoxyCompactList}\small\item\em The constructor for unrar backend. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_a12e36afbd89a4e8115a596f10101897e}{\texorpdfstring{$\sim$}{\string~}\+Unrar\+Backend}} () override=default
+\begin{DoxyCompactList}\small\item\em The default destructor for unrar backend. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7}{Archive\+Backend\+Type}} \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_a18447529c8f3325171a181f2e12611f1}{Get\+Type}} () const override
+\begin{DoxyCompactList}\small\item\em Gets the type of the backend. \end{DoxyCompactList}\item 
+QString \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_ab81e243e9bf089ec9da79040827955d8}{Get\+Name}} () const override
+\begin{DoxyCompactList}\small\item\em Gets the display name of the backend. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_a920916f0d8ab73d2c267b381b3bd1efb}{Is\+Available}} () const override
+\begin{DoxyCompactList}\small\item\em Returns if the backend is available. \end{DoxyCompactList}\item 
+const QString \& \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_a43fd1e0e381225b8e7532f369d3e3c4b}{Get\+Executable\+Path}} () const
+\begin{DoxyCompactList}\small\item\em Gets the executable path of system unrar. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend}{gxde::\+roller::\+core::\+\+Archive\+Backend}}}
+\begin{DoxyCompactItemize}
+\item 
+virtual \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend_a13863bf1cb9aefa3c201a9131bca40ce}{\texorpdfstring{$\sim$}{\string~}\+Archive\+Backend}} ()=default
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static QString \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1UnrarBackend_aae12573a54b6eccbbd7d0282afbf8cc7}{Find\+System\+Unrar}} ()
+\begin{DoxyCompactList}\small\item\em Gets the path for the system {\ttfamily unrar} ELF. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Backend that invokes the system\textquotesingle{}s non-\/free unrar executable (if installed). 
+
+\label{classgxde_1_1roller_1_1core_1_1UnrarBackend_doc-constructors}
+\Hypertarget{classgxde_1_1roller_1_1core_1_1UnrarBackend_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classgxde_1_1roller_1_1core_1_1UnrarBackend_a3c71cd2b2478c5d6b304b310fb3b1d41}\index{gxde::roller::core::UnrarBackend@{gxde::roller::core::UnrarBackend}!UnrarBackend@{UnrarBackend}}
+\index{UnrarBackend@{UnrarBackend}!gxde::roller::core::UnrarBackend@{gxde::roller::core::UnrarBackend}}
+\doxysubsubsection{\texorpdfstring{UnrarBackend()}{UnrarBackend()}}
+{\footnotesize\ttfamily \label{classgxde_1_1roller_1_1core_1_1UnrarBackend_a3c71cd2b2478c5d6b304b310fb3b1d41} 
+gxde::\+roller::\+core::\+\+Unrar\+Backend::\+\+Unrar\+Backend (\begin{DoxyParamCaption}\item[{QString}]{executable\+\_\+path}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+The constructor for unrar backend. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em executable\+\_\+path} & (QString) The executable path for {\ttfamily unrar}. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classgxde_1_1roller_1_1core_1_1UnrarBackend_a12e36afbd89a4e8115a596f10101897e}\index{gxde::roller::core::UnrarBackend@{gxde::roller::core::UnrarBackend}!````~UnrarBackend@{\texorpdfstring{$\sim$}{\string~}UnrarBackend}}
+\index{````~UnrarBackend@{\texorpdfstring{$\sim$}{\string~}UnrarBackend}!gxde::roller::core::UnrarBackend@{gxde::roller::core::UnrarBackend}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}UnrarBackend()}{\string~UnrarBackend()}}
+{\footnotesize\ttfamily \label{classgxde_1_1roller_1_1core_1_1UnrarBackend_a12e36afbd89a4e8115a596f10101897e} 
+gxde::\+roller::\+core::\+\+Unrar\+Backend::\+\texorpdfstring{$\sim$}{\string~}\+Unrar\+Backend (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [default]}}
+
+
+
+The default destructor for unrar backend. 
+
+
+
+\label{classgxde_1_1roller_1_1core_1_1UnrarBackend_doc-func-members}
+\Hypertarget{classgxde_1_1roller_1_1core_1_1UnrarBackend_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classgxde_1_1roller_1_1core_1_1UnrarBackend_aae12573a54b6eccbbd7d0282afbf8cc7}\index{gxde::roller::core::UnrarBackend@{gxde::roller::core::UnrarBackend}!FindSystemUnrar@{FindSystemUnrar}}
+\index{FindSystemUnrar@{FindSystemUnrar}!gxde::roller::core::UnrarBackend@{gxde::roller::core::UnrarBackend}}
+\doxysubsubsection{\texorpdfstring{FindSystemUnrar()}{FindSystemUnrar()}}
+{\footnotesize\ttfamily \label{classgxde_1_1roller_1_1core_1_1UnrarBackend_aae12573a54b6eccbbd7d0282afbf8cc7} 
+QString gxde::\+roller::\+core::\+\+Unrar\+Backend::\+\+Find\+System\+Unrar (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Gets the path for the system {\ttfamily unrar} ELF. 
+
+\begin{DoxyReturn}{Returns}
+The path for the system {\ttfamily unrar} executable, or an empty string if not found. 
+\end{DoxyReturn}
+\Hypertarget{classgxde_1_1roller_1_1core_1_1UnrarBackend_a43fd1e0e381225b8e7532f369d3e3c4b}\index{gxde::roller::core::UnrarBackend@{gxde::roller::core::UnrarBackend}!GetExecutablePath@{GetExecutablePath}}
+\index{GetExecutablePath@{GetExecutablePath}!gxde::roller::core::UnrarBackend@{gxde::roller::core::UnrarBackend}}
+\doxysubsubsection{\texorpdfstring{GetExecutablePath()}{GetExecutablePath()}}
+{\footnotesize\ttfamily \label{classgxde_1_1roller_1_1core_1_1UnrarBackend_a43fd1e0e381225b8e7532f369d3e3c4b} 
+const QString \& gxde::\+roller::\+core::\+\+Unrar\+Backend::\+\+Get\+Executable\+Path (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Gets the executable path of system unrar. 
+
+\begin{DoxyReturn}{Returns}
+The executable path of system unrar. 
+\end{DoxyReturn}
+\Hypertarget{classgxde_1_1roller_1_1core_1_1UnrarBackend_ab81e243e9bf089ec9da79040827955d8}\index{gxde::roller::core::UnrarBackend@{gxde::roller::core::UnrarBackend}!GetName@{GetName}}
+\index{GetName@{GetName}!gxde::roller::core::UnrarBackend@{gxde::roller::core::UnrarBackend}}
+\doxysubsubsection{\texorpdfstring{GetName()}{GetName()}}
+{\footnotesize\ttfamily \label{classgxde_1_1roller_1_1core_1_1UnrarBackend_ab81e243e9bf089ec9da79040827955d8} 
+QString gxde::\+roller::\+core::\+\+Unrar\+Backend::\+\+Get\+Name (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Gets the display name of the backend. 
+
+\begin{DoxyReturn}{Returns}
+The display name of the backend. 
+\end{DoxyReturn}
+
+
+Implements \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend_a3ae0d2d111cb513fc37bc17d13e85781}{gxde::\+roller::\+core::\+\+Archive\+Backend}}.
+
+\Hypertarget{classgxde_1_1roller_1_1core_1_1UnrarBackend_a18447529c8f3325171a181f2e12611f1}\index{gxde::roller::core::UnrarBackend@{gxde::roller::core::UnrarBackend}!GetType@{GetType}}
+\index{GetType@{GetType}!gxde::roller::core::UnrarBackend@{gxde::roller::core::UnrarBackend}}
+\doxysubsubsection{\texorpdfstring{GetType()}{GetType()}}
+{\footnotesize\ttfamily \label{classgxde_1_1roller_1_1core_1_1UnrarBackend_a18447529c8f3325171a181f2e12611f1} 
+\doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7}{Archive\+Backend\+Type}} gxde::\+roller::\+core::\+\+Unrar\+Backend::\+\+Get\+Type (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Gets the type of the backend. 
+
+\begin{DoxyReturn}{Returns}
+The type of the backend. 
+\end{DoxyReturn}
+
+
+Implements \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend_a25d1056abe8199ab65a923f79101a5fa}{gxde::\+roller::\+core::\+\+Archive\+Backend}}.
+
+\Hypertarget{classgxde_1_1roller_1_1core_1_1UnrarBackend_a920916f0d8ab73d2c267b381b3bd1efb}\index{gxde::roller::core::UnrarBackend@{gxde::roller::core::UnrarBackend}!IsAvailable@{IsAvailable}}
+\index{IsAvailable@{IsAvailable}!gxde::roller::core::UnrarBackend@{gxde::roller::core::UnrarBackend}}
+\doxysubsubsection{\texorpdfstring{IsAvailable()}{IsAvailable()}}
+{\footnotesize\ttfamily \label{classgxde_1_1roller_1_1core_1_1UnrarBackend_a920916f0d8ab73d2c267b381b3bd1efb} 
+bool gxde::\+roller::\+core::\+\+Unrar\+Backend::\+\+Is\+Available (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Returns if the backend is available. 
+
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} if the backend is avaliable, {\ttfamily false} otherwise. 
+\end{DoxyReturn}
+
+
+Implements \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend_aa6acdc7e3ac5f5f991d8b251c557ba97}{gxde::\+roller::\+core::\+\+Archive\+Backend}}.
+
+
+
+The documentation for this class was generated from the following files:\begin{DoxyCompactItemize}
+\item 
+src/\+archive\+\_\+backend/\+unrar\+\_\+backend/\doxymbox{\hyperlink{unrar__backend_8h}{unrar\+\_\+backend.\+h}}\item 
+src/\+archive\+\_\+backend/\+unrar\+\_\+backend/\doxymbox{\hyperlink{unrar__backend_8cc}{unrar\+\_\+backend.\+cc}}\end{DoxyCompactItemize}

@@ -1,0 +1,52 @@
+\doxysection{seven\+\_\+zip\+\_\+backend.\+h}
+\hypertarget{seven__zip__backend_8h_source}{}\label{seven__zip__backend_8h_source}\index{src/archive\_backend/seven\_zip\_backend/seven\_zip\_backend.h@{src/archive\_backend/seven\_zip\_backend/seven\_zip\_backend.h}}
+\doxymbox{\hyperlink{seven__zip__backend_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00002\ \textcolor{comment}{\ *\ Copyright\ (C)\ 2026\ CharOfString\ <root@charofstring.cc>}}
+\DoxyCodeLine{00003\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00004\ \textcolor{comment}{\ *\ This\ program\ is\ free\ software:\ you\ can\ redistribute\ it\ and/or\ modify\ it\ under}}
+\DoxyCodeLine{00005\ \textcolor{comment}{\ *\ the\ terms\ of\ the\ GNU\ General\ Public\ License\ as\ published\ by\ the\ Free\ Software}}
+\DoxyCodeLine{00006\ \textcolor{comment}{\ *\ Foundation,\ either\ version\ 3\ of\ the\ License,\ or\ (at\ your\ option)\ any\ later}}
+\DoxyCodeLine{00007\ \textcolor{comment}{\ *\ version.}}
+\DoxyCodeLine{00008\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00009\ \textcolor{comment}{\ *\ This\ program\ is\ distributed\ in\ the\ hope\ that\ it\ will\ be\ useful,\ but\ WITHOUT}}
+\DoxyCodeLine{00010\ \textcolor{comment}{\ *\ ANY\ WARRANTY;\ without\ even\ the\ implied\ warranty\ of\ MERCHANTABILITY\ or\ FITNESS}}
+\DoxyCodeLine{00011\ \textcolor{comment}{\ *\ FOR\ A\ PARTICULAR\ PURPOSE.\ See\ the\ GNU\ General\ Public\ License\ for\ more}}
+\DoxyCodeLine{00012\ \textcolor{comment}{\ *\ details.}}
+\DoxyCodeLine{00013\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00014\ \textcolor{comment}{\ *\ You\ should\ have\ received\ a\ copy\ of\ the\ GNU\ General\ Public\ License\ along\ with}}
+\DoxyCodeLine{00015\ \textcolor{comment}{\ *\ this\ program.\ If\ not,\ see\ <https://www.gnu.org/licenses/>.}}
+\DoxyCodeLine{00016\ \textcolor{comment}{\ *\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00017\ \textcolor{comment}{\ *\ The\ backend\ that\ calls\ for\ internal\ 7-\/Zip\ handler.}}
+\DoxyCodeLine{00018\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#ifndef\ SRC\_ARCHIVE\_BACKEND\_SEVEN\_ZIP\_BACKEND\_SEVEN\_ZIP\_BACKEND\_H\_}}
+\DoxyCodeLine{00021\ \textcolor{preprocessor}{\#define\ SRC\_ARCHIVE\_BACKEND\_SEVEN\_ZIP\_BACKEND\_SEVEN\_ZIP\_BACKEND\_H\_}}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{archive__backend_8h}{src/archive\_backend/archive\_backend.h}}"{}}}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacegxde}{gxde}}\ \{}
+\DoxyCodeLine{00026\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacegxde_1_1roller}{roller}}\ \{}
+\DoxyCodeLine{00027\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core}{core}}\ \{}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00036\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1SevenZipBackend_a198161c600369c5b509a28af866b7636}{SevenZipBackend}}\ final\ :\ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend}{ArchiveBackend}}\ \{}
+\DoxyCodeLine{00037\ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00041\ \ \ \textcolor{keyword}{explicit}\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1SevenZipBackend_a198161c600369c5b509a28af866b7636}{SevenZipBackend}}();}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00046\ \ \ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1SevenZipBackend_a198161c600369c5b509a28af866b7636}{\string~SevenZipBackend}}();}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00052\ \ \ \doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7}{ArchiveBackendType}}\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1SevenZipBackend_a228df83715e2d4ee5a587fd3c968d96f}{GetType}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00058\ \ \ QString\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1SevenZipBackend_a39b496d87dd650bfd8ae2f24e13af55e}{GetName}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00059\ }
+\DoxyCodeLine{00064\ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1SevenZipBackend_ae2ab9ab3215ec2383be3fcbcba516212}{IsAvailable}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00065\ \};}
+\DoxyCodeLine{00066\ }
+\DoxyCodeLine{00067\ \}\ \ \textcolor{comment}{//\ namespace\ core}}
+\DoxyCodeLine{00068\ \}\ \ \textcolor{comment}{//\ namespace\ roller}}
+\DoxyCodeLine{00069\ \}\ \ \textcolor{comment}{//\ namespace\ gxde}}
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00071\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ SRC\_ARCHIVE\_BACKEND\_SEVEN\_ZIP\_BACKEND\_SEVEN\_ZIP\_BACKEND\_H\_}}
+
+\end{DoxyCode}

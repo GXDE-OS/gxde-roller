@@ -76,6 +76,25 @@ target_link_libraries(gxde_roller_translation_loader
     absl::strings
 )
 
+add_library(gxde_roller_archive_backend STATIC
+  src/archive_backend/archive_backend.h
+  src/archive_backend/archive_backend_factory/archive_backend_factory.cc
+  src/archive_backend/archive_backend_factory/archive_backend_factory.h
+  src/archive_backend/libarchive_backend/libarchive_backend.cc
+  src/archive_backend/libarchive_backend/libarchive_backend.h
+  src/archive_backend/seven_zip_backend/seven_zip_backend.cc
+  src/archive_backend/seven_zip_backend/seven_zip_backend.h
+  src/archive_backend/unrar_backend/unrar_backend.cc
+  src/archive_backend/unrar_backend/unrar_backend.h)
+target_include_directories(gxde_roller_archive_backend
+  PUBLIC ${PROJECT_SOURCE_DIR})
+target_link_libraries(gxde_roller_archive_backend
+  PUBLIC
+    Qt6::Core
+  PRIVATE
+    absl::log
+)
+
 add_executable(gxde-roller
   src/main.cc
   res/qml.qrc
@@ -86,6 +105,7 @@ set_target_properties(gxde-roller PROPERTIES AUTOMOC ON AUTORCC ON)
 target_link_libraries(gxde-roller
   PRIVATE
     gxde_roller_translation_loader
+    gxde_roller_archive_backend
     Qt6::Gui
     Qt6::Qml
     Qt6::Quick

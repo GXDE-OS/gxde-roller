@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="dir_4b208f91503ba281fef15bd89bce88de" kind="dir">
+    <compoundname>src/archive_backend</compoundname>
+    <innerdir refid="dir_b46a154214a156cffa894d3abc6ec80c">src/archive_backend/archive_backend_factory</innerdir>
+    <innerdir refid="dir_e2f6241ff6a871d359eb29a8e3b87406">src/archive_backend/libarchive_backend</innerdir>
+    <innerdir refid="dir_c1530ed4783d5dcf7a9961f6f966a840">src/archive_backend/seven_zip_backend</innerdir>
+    <innerdir refid="dir_275b2401093f5ea0cd485b444ead3acc">src/archive_backend/unrar_backend</innerdir>
+    <innerfile refid="archive__backend_8h">archive_backend.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/archive_backend/"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="namespacegxde_1_1roller" kind="namespace" language="C++">
+    <compoundname>gxde::roller</compoundname>
+    <innerclass refid="classgxde_1_1roller_1_1TranslationLoader" prot="public">gxde::roller::TranslationLoader</innerclass>
+    <innernamespace refid="namespacegxde_1_1roller_1_1core">gxde::roller::core</innernamespace>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207d" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>LanguageType</name>
+        <qualifiedname>gxde::roller::LanguageType</qualifiedname>
+        <enumvalue id="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207dac7a675dbb9e908e1af8f5fcfa356cec5" prot="public">
+          <name>kArSa</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da27f2536bae71ae9ea3823a4a856515f5" prot="public">
+          <name>kEnUs</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da7c1b72e79ead0d08ec11708f41137325" prot="public">
+          <name>kEsEs</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207daf37d809e84b0850165ab4694985b13ef" prot="public">
+          <name>kFrFr</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207dade3953b3e870f58b6a41402b214b1843" prot="public">
+          <name>kJaJp</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207daefb4fd057e8b176c7bcba8abbf92f2d3" prot="public">
+          <name>kKoKr</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da547ba925afa5a66c64fe675af8939800" prot="public">
+          <name>kRuRu</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da5353abfdab1857ba264ab23556862254" prot="public">
+          <name>kZhCn</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da1c6cbe7d288abd32847669261866289d" prot="public">
+          <name>kZhHk</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/translation_loader/translation_loader.h" line="33" column="1" bodyfile="src/translation_loader/translation_loader.h" bodystart="33" bodyend="43"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/archive_backend/archive_backend.h" line="26" column="1"/>
+  </compounddef>
+</doxygen>

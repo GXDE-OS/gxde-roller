@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="README_8md" kind="file" language="Markdown">
+    <compoundname>README.md</compoundname>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline><highlight class="normal">#<sp/>GXDE<sp/>Roller</highlight></codeline>
+<codeline><highlight class="normal">##<sp/>Introduction</highlight></codeline>
+<codeline><highlight class="normal">GXDE<sp/>roller<sp/>is<sp/>the<sp/>compressed<sp/>file<sp/>handler<sp/>for<sp/>GXDE<sp/>OS<sp/>&amp;<sp/>FlakeShell,<sp/>aiming<sp/>to<sp/>provide<sp/>lightweight<sp/></highlight></codeline>
+<codeline><highlight class="normal">unzipping<sp/>experience<sp/>for<sp/>Linux.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>Tech<sp/>Stack</highlight></codeline>
+<codeline><highlight class="normal">GXDE<sp/>Roller<sp/>is<sp/>bulit<sp/>with:</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>Vendored<sp/>part:<sp/></highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>**7-Zip<sp/>(w/o<sp/>the<sp/>unfree<sp/>`unrar`<sp/>part)**:<sp/>https://github.com/ip7z/7zip.git.</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>**LibArchive**:<sp/>https://github.com/libarchive/libarchive.git.</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>**Abseil**:<sp/>https://github.com/abseil/abseil-cpp.git.</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>External<sp/>building<sp/>dependencies:</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>**GXDE<sp/>Bernese**:<sp/>https://github.com/GXDE-OS/gxde-bernese.</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>**GXTK7**:<sp/>https://github.com/GXDE-OS/GXTK7.</highlight></codeline>
+<codeline><highlight class="normal">-<sp/>External<sp/>runtime<sp/>dependencie(s):</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/>-<sp/>**Unrar**:<sp/>https://packages.debian.org/trixie/unrar.<sp/>(OPTIONAL,<sp/>for<sp/>better<sp/>RAR<sp/>file<sp/>handling).</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">##<sp/>License</highlight></codeline>
+<codeline><highlight class="normal">GXDE<sp/>Roller<sp/>is<sp/>licensed<sp/>under<sp/>[GNU<sp/>GENERAL<sp/>PUBLIC<sp/>LICENSE<sp/>Version<sp/>3](./COPYING).<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/></highlight></codeline>
+<codeline><highlight class="normal">copy<sp/>of<sp/>the<sp/>license<sp/>under<sp/>the<sp/>`COPYING`<sp/>section.</highlight></codeline>
+<codeline></codeline>
+<codeline><highlight class="normal">For<sp/>licenses<sp/>of<sp/>all<sp/>vendored<sp/>third-party<sp/>libraries,<sp/>please<sp/>refer<sp/>to<sp/></highlight></codeline>
+<codeline><highlight class="normal">[lib/README.md](./lib/README.md).</highlight></codeline>
+    </programlisting>
+    <location file="README.md"/>
+  </compounddef>
+</doxygen>

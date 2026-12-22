@@ -1,0 +1,111 @@
+.TH "gxde::roller::core::LibArchiveBackend" 3 "Version 1.0.0" "GXDE Roller" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+gxde::roller::core::LibArchiveBackend \- The backend that calls for internal libarchive handler\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <libarchive_backend\&.h>\fP
+.PP
+Inherits \fBgxde::roller::core::ArchiveBackend\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBLibArchiveBackend\fP ()"
+.br
+.RI "The constructor of libarchive backend\&. "
+.ti -1c
+.RI "\fB~LibArchiveBackend\fP () override=default"
+.br
+.RI "The destructor of libarchive backend\&. "
+.ti -1c
+.RI "\fBArchiveBackendType\fP \fBGetType\fP () const override"
+.br
+.RI "Get the type of the current backend\&. "
+.ti -1c
+.RI "QString \fBGetName\fP () const override"
+.br
+.RI "Gets the display string of the current backend type\&. "
+.ti -1c
+.RI "bool \fBIsAvailable\fP () const override"
+.br
+.RI "Returns if the backend is available\&. "
+.in -1c
+
+Public Member Functions inherited from \fBgxde::roller::core::ArchiveBackend\fP
+.in +1c
+.ti -1c
+.RI "virtual \fB~ArchiveBackend\fP ()=default"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+The backend that calls for internal libarchive handler\&. 
+
+
+.PP
+\fBNote\fP
+.RS 4
+For normal zip file handling, \fR\fBgxde::roller::core::SevenZipBackend\fP\fP is supposed to be used, and for \fR\fP\&.rar files, we suggest you to check if \fRgxde::roller::core::Unrarbackend\fP is available, and use this backend only as a fallback\&. 
+.RE
+.PP
+
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "gxde::roller::core::LibArchiveBackend::LibArchiveBackend ()"
+
+.PP
+The constructor of libarchive backend\&. 
+.SS "gxde::roller::core::LibArchiveBackend::~LibArchiveBackend ()\fR [override]\fP, \fR [default]\fP"
+
+.PP
+The destructor of libarchive backend\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "QString gxde::roller::core::LibArchiveBackend::GetName () const\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Gets the display string of the current backend type\&. 
+.PP
+\fBReturns\fP
+.RS 4
+The display string of the current backend type\&. 
+.RE
+.PP
+
+.PP
+Implements \fBgxde::roller::core::ArchiveBackend\fP\&.
+.SS "\fBArchiveBackendType\fP gxde::roller::core::LibArchiveBackend::GetType () const\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Get the type of the current backend\&. 
+.PP
+\fBReturns\fP
+.RS 4
+The type of the current backend\&. 
+.RE
+.PP
+
+.PP
+Implements \fBgxde::roller::core::ArchiveBackend\fP\&.
+.SS "bool gxde::roller::core::LibArchiveBackend::IsAvailable () const\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Returns if the backend is available\&. 
+.PP
+\fBReturns\fP
+.RS 4
+\fRtrue\fP if the backend is avaliable, \fRfalse\fP otherwise\&. 
+.RE
+.PP
+
+.PP
+Implements \fBgxde::roller::core::ArchiveBackend\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for GXDE Roller from the source code\&.

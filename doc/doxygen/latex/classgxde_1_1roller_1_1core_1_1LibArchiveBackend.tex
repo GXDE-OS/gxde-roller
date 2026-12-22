@@ -1,0 +1,130 @@
+\doxysection{gxde::roller::core::Lib\+Archive\+Backend Class Reference}
+\hypertarget{classgxde_1_1roller_1_1core_1_1LibArchiveBackend}{}\label{classgxde_1_1roller_1_1core_1_1LibArchiveBackend}\index{gxde::roller::core::LibArchiveBackend@{gxde::roller::core::LibArchiveBackend}}
+
+
+The backend that calls for internal libarchive handler.  
+
+
+
+
+{\ttfamily \+\#include $<$libarchive\+\_\+backend.\+h$>$}
+
+Inheritance diagram for gxde::roller::core::Lib\+Archive\+Backend:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classgxde_1_1roller_1_1core_1_1LibArchiveBackend}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a5fcde66ec380782a4ec224467e289b5c}{Lib\+Archive\+Backend}} ()
+\begin{DoxyCompactList}\small\item\em The constructor of libarchive backend. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a2700b68ee1b53e6ef6d468ff0212ab19}{\texorpdfstring{$\sim$}{\string~}\+Lib\+Archive\+Backend}} () override=default
+\begin{DoxyCompactList}\small\item\em The destructor of libarchive backend. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7}{Archive\+Backend\+Type}} \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a8e37fb3fce3345b3e5fcb27c44108d61}{Get\+Type}} () const override
+\begin{DoxyCompactList}\small\item\em Get the type of the current backend. \end{DoxyCompactList}\item 
+QString \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a6e5fab4617f7cd87d7550a3fedad3451}{Get\+Name}} () const override
+\begin{DoxyCompactList}\small\item\em Gets the display string of the current backend type. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_aaa988296c8e4aae6d09a3a6490c99314}{Is\+Available}} () const override
+\begin{DoxyCompactList}\small\item\em Returns if the backend is available. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend}{gxde::\+roller::\+core::\+\+Archive\+Backend}}}
+\begin{DoxyCompactItemize}
+\item 
+virtual \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend_a13863bf1cb9aefa3c201a9131bca40ce}{\texorpdfstring{$\sim$}{\string~}\+Archive\+Backend}} ()=default
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+The backend that calls for internal libarchive handler. 
+
+\begin{DoxyNote}{Note}
+For normal zip file handling, {\ttfamily \doxylink{classgxde_1_1roller_1_1core_1_1SevenZipBackend}{gxde::\+roller::\+core::\+\+Seven\+Zip\+Backend}} is supposed to be used, and for {\ttfamily }.rar files, we suggest you to check if {\ttfamily gxde::\+roller::\+core::\+\+Unrarbackend} is available, and use this backend only as a fallback. 
+\end{DoxyNote}
+
+
+\label{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_doc-constructors}
+\Hypertarget{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a5fcde66ec380782a4ec224467e289b5c}\index{gxde::roller::core::LibArchiveBackend@{gxde::roller::core::LibArchiveBackend}!LibArchiveBackend@{LibArchiveBackend}}
+\index{LibArchiveBackend@{LibArchiveBackend}!gxde::roller::core::LibArchiveBackend@{gxde::roller::core::LibArchiveBackend}}
+\doxysubsubsection{\texorpdfstring{LibArchiveBackend()}{LibArchiveBackend()}}
+{\footnotesize\ttfamily \label{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a5fcde66ec380782a4ec224467e289b5c} 
+gxde::\+roller::\+core::\+\+Lib\+Archive\+Backend::\+\+Lib\+Archive\+Backend (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+The constructor of libarchive backend. 
+
+\Hypertarget{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a2700b68ee1b53e6ef6d468ff0212ab19}\index{gxde::roller::core::LibArchiveBackend@{gxde::roller::core::LibArchiveBackend}!````~LibArchiveBackend@{\texorpdfstring{$\sim$}{\string~}LibArchiveBackend}}
+\index{````~LibArchiveBackend@{\texorpdfstring{$\sim$}{\string~}LibArchiveBackend}!gxde::roller::core::LibArchiveBackend@{gxde::roller::core::LibArchiveBackend}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}LibArchiveBackend()}{\string~LibArchiveBackend()}}
+{\footnotesize\ttfamily \label{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a2700b68ee1b53e6ef6d468ff0212ab19} 
+gxde::\+roller::\+core::\+\+Lib\+Archive\+Backend::\+\texorpdfstring{$\sim$}{\string~}\+Lib\+Archive\+Backend (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [default]}}
+
+
+
+The destructor of libarchive backend. 
+
+
+
+\label{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_doc-func-members}
+\Hypertarget{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a6e5fab4617f7cd87d7550a3fedad3451}\index{gxde::roller::core::LibArchiveBackend@{gxde::roller::core::LibArchiveBackend}!GetName@{GetName}}
+\index{GetName@{GetName}!gxde::roller::core::LibArchiveBackend@{gxde::roller::core::LibArchiveBackend}}
+\doxysubsubsection{\texorpdfstring{GetName()}{GetName()}}
+{\footnotesize\ttfamily \label{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a6e5fab4617f7cd87d7550a3fedad3451} 
+QString gxde::\+roller::\+core::\+\+Lib\+Archive\+Backend::\+\+Get\+Name (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Gets the display string of the current backend type. 
+
+\begin{DoxyReturn}{Returns}
+The display string of the current backend type. 
+\end{DoxyReturn}
+
+
+Implements \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend_a3ae0d2d111cb513fc37bc17d13e85781}{gxde::\+roller::\+core::\+\+Archive\+Backend}}.
+
+\Hypertarget{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a8e37fb3fce3345b3e5fcb27c44108d61}\index{gxde::roller::core::LibArchiveBackend@{gxde::roller::core::LibArchiveBackend}!GetType@{GetType}}
+\index{GetType@{GetType}!gxde::roller::core::LibArchiveBackend@{gxde::roller::core::LibArchiveBackend}}
+\doxysubsubsection{\texorpdfstring{GetType()}{GetType()}}
+{\footnotesize\ttfamily \label{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_a8e37fb3fce3345b3e5fcb27c44108d61} 
+\doxymbox{\hyperlink{namespacegxde_1_1roller_1_1core_a45fe8226cf413abe1f7c2bd4816b4cb7}{Archive\+Backend\+Type}} gxde::\+roller::\+core::\+\+Lib\+Archive\+Backend::\+\+Get\+Type (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Get the type of the current backend. 
+
+\begin{DoxyReturn}{Returns}
+The type of the current backend. 
+\end{DoxyReturn}
+
+
+Implements \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend_a25d1056abe8199ab65a923f79101a5fa}{gxde::\+roller::\+core::\+\+Archive\+Backend}}.
+
+\Hypertarget{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_aaa988296c8e4aae6d09a3a6490c99314}\index{gxde::roller::core::LibArchiveBackend@{gxde::roller::core::LibArchiveBackend}!IsAvailable@{IsAvailable}}
+\index{IsAvailable@{IsAvailable}!gxde::roller::core::LibArchiveBackend@{gxde::roller::core::LibArchiveBackend}}
+\doxysubsubsection{\texorpdfstring{IsAvailable()}{IsAvailable()}}
+{\footnotesize\ttfamily \label{classgxde_1_1roller_1_1core_1_1LibArchiveBackend_aaa988296c8e4aae6d09a3a6490c99314} 
+bool gxde::\+roller::\+core::\+\+Lib\+Archive\+Backend::\+\+Is\+Available (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Returns if the backend is available. 
+
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} if the backend is avaliable, {\ttfamily false} otherwise. 
+\end{DoxyReturn}
+
+
+Implements \doxymbox{\hyperlink{classgxde_1_1roller_1_1core_1_1ArchiveBackend_aa6acdc7e3ac5f5f991d8b251c557ba97}{gxde::\+roller::\+core::\+\+Archive\+Backend}}.
+
+
+
+The documentation for this class was generated from the following files:\begin{DoxyCompactItemize}
+\item 
+src/\+archive\+\_\+backend/\+libarchive\+\_\+backend/\doxymbox{\hyperlink{libarchive__backend_8h}{libarchive\+\_\+backend.\+h}}\item 
+src/\+archive\+\_\+backend/\+libarchive\+\_\+backend/\doxymbox{\hyperlink{libarchive__backend_8cc}{libarchive\+\_\+backend.\+cc}}\end{DoxyCompactItemize}

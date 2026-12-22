@@ -1,0 +1,111 @@
+.TH "gxde::roller::core::SevenZipBackend" 3 "Version 1.0.0" "GXDE Roller" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+gxde::roller::core::SevenZipBackend \- The backend that calls for internal 7-Zip handler\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fR#include <seven_zip_backend\&.h>\fP
+.PP
+Inherits \fBgxde::roller::core::ArchiveBackend\fP\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBSevenZipBackend\fP ()"
+.br
+.RI "The constructor for the 7-Zip backend\&. "
+.ti -1c
+.RI "\fB~SevenZipBackend\fP ()"
+.br
+.RI "The destructor for the 7-Zip backend\&. "
+.ti -1c
+.RI "\fBArchiveBackendType\fP \fBGetType\fP () const override"
+.br
+.RI "Get the type of the current backend\&. "
+.ti -1c
+.RI "QString \fBGetName\fP () const override"
+.br
+.RI "Gets the display string of the current backend type\&. "
+.ti -1c
+.RI "bool \fBIsAvailable\fP () const override"
+.br
+.RI "Returns if the backend is available\&. "
+.in -1c
+
+Public Member Functions inherited from \fBgxde::roller::core::ArchiveBackend\fP
+.in +1c
+.ti -1c
+.RI "virtual \fB~ArchiveBackend\fP ()=default"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+The backend that calls for internal 7-Zip handler\&. 
+
+
+.PP
+\fBNote\fP
+.RS 4
+For the integrated 7-Zip integration, the non-free unrar parts has been removed\&. If you want to use the non-free unrar part, you should install unrar in your system yourself and call the \fR\fBgxde::roller::core::UnrarBackend\fP\fP\&. 
+.RE
+.PP
+
+.SH "Constructor & Destructor Documentation"
+.PP 
+.SS "gxde::roller::core::SevenZipBackend::SevenZipBackend ()\fR [explicit]\fP"
+
+.PP
+The constructor for the 7-Zip backend\&. 
+.SS "gxde::roller::core::SevenZipBackend::~SevenZipBackend ()"
+
+.PP
+The destructor for the 7-Zip backend\&. 
+.SH "Member Function Documentation"
+.PP 
+.SS "QString gxde::roller::core::SevenZipBackend::GetName () const\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Gets the display string of the current backend type\&. 
+.PP
+\fBReturns\fP
+.RS 4
+The display string of the current backend type\&. 
+.RE
+.PP
+
+.PP
+Implements \fBgxde::roller::core::ArchiveBackend\fP\&.
+.SS "\fBArchiveBackendType\fP gxde::roller::core::SevenZipBackend::GetType () const\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Get the type of the current backend\&. 
+.PP
+\fBReturns\fP
+.RS 4
+The type of the current backend\&. 
+.RE
+.PP
+
+.PP
+Implements \fBgxde::roller::core::ArchiveBackend\fP\&.
+.SS "bool gxde::roller::core::SevenZipBackend::IsAvailable () const\fR [override]\fP, \fR [virtual]\fP"
+
+.PP
+Returns if the backend is available\&. 
+.PP
+\fBReturns\fP
+.RS 4
+\fRtrue\fP if the backend is avaliable, \fRfalse\fP otherwise\&. 
+.RE
+.PP
+
+.PP
+Implements \fBgxde::roller::core::ArchiveBackend\fP\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for GXDE Roller from the source code\&.

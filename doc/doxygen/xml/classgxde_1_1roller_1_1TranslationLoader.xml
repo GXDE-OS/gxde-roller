@@ -1,0 +1,295 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="classgxde_1_1roller_1_1TranslationLoader" kind="class" language="C++" prot="public">
+    <compoundname>gxde::roller::TranslationLoader</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">QTranslator</basecompoundref>
+    <includes refid="translation__loader_8h" local="no">translation_loader.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classgxde_1_1roller_1_1TranslationLoader_1aa55f4128eba03942d510221e4db0f614" prot="private" static="no" mutable="no">
+        <type><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207d" kindref="member">LanguageType</ref></type>
+        <definition>LanguageType gxde::roller::TranslationLoader::fallback_lng_</definition>
+        <argsstring></argsstring>
+        <name>fallback_lng_</name>
+        <qualifiedname>gxde::roller::TranslationLoader::fallback_lng_</qualifiedname>
+        <initializer>= <ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da27f2536bae71ae9ea3823a4a856515f5" kindref="member">LanguageType::kEnUs</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/translation_loader/translation_loader.h" line="67" column="16" bodyfile="src/translation_loader/translation_loader.h" bodystart="67" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classgxde_1_1roller_1_1TranslationLoader_1ad931998bd91f658dc6835db9339038cf" prot="private" static="no" mutable="no">
+        <type><ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207d" kindref="member">LanguageType</ref></type>
+        <definition>LanguageType gxde::roller::TranslationLoader::current_lng_</definition>
+        <argsstring></argsstring>
+        <name>current_lng_</name>
+        <qualifiedname>gxde::roller::TranslationLoader::current_lng_</qualifiedname>
+        <initializer>= <ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207da27f2536bae71ae9ea3823a4a856515f5" kindref="member">LanguageType::kEnUs</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/translation_loader/translation_loader.h" line="68" column="16" bodyfile="src/translation_loader/translation_loader.h" bodystart="68" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classgxde_1_1roller_1_1TranslationLoader_1a1604504ef723531518cc7407aafc167c" prot="private" static="no" mutable="no">
+        <type>QSettings *</type>
+        <definition>QSettings* gxde::roller::TranslationLoader::translation_</definition>
+        <argsstring></argsstring>
+        <name>translation_</name>
+        <qualifiedname>gxde::roller::TranslationLoader::translation_</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/translation_loader/translation_loader.h" line="69" column="13" bodyfile="src/translation_loader/translation_loader.h" bodystart="69" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classgxde_1_1roller_1_1TranslationLoader_1ae2753eb377529fdbce65361f4ca67570" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>gxde::roller::TranslationLoader::TranslationLoader</definition>
+        <argsstring>(const QString &amp;file, const LanguageType &amp;fallback_lng)</argsstring>
+        <name>TranslationLoader</name>
+        <qualifiedname>gxde::roller::TranslationLoader::TranslationLoader</qualifiedname>
+        <param>
+          <type>const QString &amp;</type>
+          <declname>file</declname>
+        </param>
+        <param>
+          <type>const <ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207d" kindref="member">LanguageType</ref> &amp;</type>
+          <declname>fallback_lng</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/translation_loader/translation_loader.h" line="49" column="12" bodyfile="src/translation_loader/translation_loader.cc" bodystart="35" bodyend="51"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1TranslationLoader_1aa65923c9d4cad227790eb51037335246" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>gxde::roller::TranslationLoader::~TranslationLoader</definition>
+        <argsstring>() override=default</argsstring>
+        <name>~TranslationLoader</name>
+        <qualifiedname>gxde::roller::TranslationLoader::~TranslationLoader</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/translation_loader/translation_loader.h" line="51" column="3"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1TranslationLoader_1ad25e739eae5c1473f6c4fd105b1b3115" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>QString</type>
+        <definition>QString gxde::roller::TranslationLoader::GetTranslation</definition>
+        <argsstring>(const QString &amp;message)</argsstring>
+        <name>GetTranslation</name>
+        <qualifiedname>gxde::roller::TranslationLoader::GetTranslation</qualifiedname>
+        <param>
+          <type>const QString &amp;</type>
+          <declname>message</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/translation_loader/translation_loader.h" line="55" column="11" bodyfile="src/translation_loader/translation_loader.cc" bodystart="189" bodyend="211"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1TranslationLoader_1a7384ceb0d837d1bfd3e472b650b54dc6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>Q_INVOKABLE QString</type>
+        <definition>QString gxde::roller::TranslationLoader::Tr</definition>
+        <argsstring>(const QString &amp;message)</argsstring>
+        <name>Tr</name>
+        <qualifiedname>gxde::roller::TranslationLoader::Tr</qualifiedname>
+        <param>
+          <type>const QString &amp;</type>
+          <declname>message</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/translation_loader/translation_loader.h" line="56" column="23" bodyfile="src/translation_loader/translation_loader.cc" bodystart="229" bodyend="231"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1TranslationLoader_1a102c5b37bda75ccc28ea72d95f70afab" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>QString</type>
+        <definition>QString gxde::roller::TranslationLoader::translate</definition>
+        <argsstring>(const char *context, const char *source_text, const char *disambiguation, int n) const override</argsstring>
+        <name>translate</name>
+        <qualifiedname>gxde::roller::TranslationLoader::translate</qualifiedname>
+        <param>
+          <type>const char *</type>
+          <declname>context</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>source_text</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>disambiguation</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/translation_loader/translation_loader.h" line="58" column="11" bodyfile="src/translation_loader/translation_loader.cc" bodystart="213" bodyend="225"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1TranslationLoader_1a532588ecc7118293414f9074677d69c9" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool gxde::roller::TranslationLoader::isEmpty</definition>
+        <argsstring>() const override</argsstring>
+        <name>isEmpty</name>
+        <qualifiedname>gxde::roller::TranslationLoader::isEmpty</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/translation_loader/translation_loader.h" line="60" column="8" bodyfile="src/translation_loader/translation_loader.cc" bodystart="227" bodyend="227"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classgxde_1_1roller_1_1TranslationLoader_1abe827a69ec77a0191e300dd68482a0da" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>QString</type>
+        <definition>QString gxde::roller::TranslationLoader::GetLocaleSuffix</definition>
+        <argsstring>(const LanguageType &amp;type)</argsstring>
+        <name>GetLocaleSuffix</name>
+        <qualifiedname>gxde::roller::TranslationLoader::GetLocaleSuffix</qualifiedname>
+        <param>
+          <type>const <ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207d" kindref="member">LanguageType</ref> &amp;</type>
+          <declname>type</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/translation_loader/translation_loader.h" line="53" column="18" bodyfile="src/translation_loader/translation_loader.cc" bodystart="53" bodyend="86"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1TranslationLoader_1a472088fbfd74dd452f6798ed773ec811" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>QString</type>
+        <definition>QString gxde::roller::TranslationLoader::GetLocaleDisplayName</definition>
+        <argsstring>(const LanguageType &amp;type)</argsstring>
+        <name>GetLocaleDisplayName</name>
+        <qualifiedname>gxde::roller::TranslationLoader::GetLocaleDisplayName</qualifiedname>
+        <param>
+          <type>const <ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207d" kindref="member">LanguageType</ref> &amp;</type>
+          <declname>type</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/translation_loader/translation_loader.h" line="54" column="18" bodyfile="src/translation_loader/translation_loader.cc" bodystart="88" bodyend="121"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classgxde_1_1roller_1_1TranslationLoader_1af232862e4cdb430b3fa23f2d1538629b" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void gxde::roller::TranslationLoader::RecordCurrentLanguage</definition>
+        <argsstring>(const QLocale &amp;locale)</argsstring>
+        <name>RecordCurrentLanguage</name>
+        <qualifiedname>gxde::roller::TranslationLoader::RecordCurrentLanguage</qualifiedname>
+        <param>
+          <type>const QLocale &amp;</type>
+          <declname>locale</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/translation_loader/translation_loader.h" line="63" column="8" bodyfile="src/translation_loader/translation_loader.cc" bodystart="123" bodyend="173"/>
+      </memberdef>
+      <memberdef kind="function" id="classgxde_1_1roller_1_1TranslationLoader_1a3a5e5f52a9925a3d74f2141370b75248" prot="private" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>std::optional&lt; QString &gt;</type>
+        <definition>std::optional&lt; QString &gt; gxde::roller::TranslationLoader::FindTranslation</definition>
+        <argsstring>(const QString &amp;message, const LanguageType &amp;lng) const</argsstring>
+        <name>FindTranslation</name>
+        <qualifiedname>gxde::roller::TranslationLoader::FindTranslation</qualifiedname>
+        <param>
+          <type>const QString &amp;</type>
+          <declname>message</declname>
+        </param>
+        <param>
+          <type>const <ref refid="namespacegxde_1_1roller_1a1b76c000381705405a3621a0232b207d" kindref="member">LanguageType</ref> &amp;</type>
+          <declname>lng</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/translation_loader/translation_loader.h" line="64" column="17" bodyfile="src/translation_loader/translation_loader.cc" bodystart="175" bodyend="187"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>QTranslator</label>
+      </node>
+      <node id="1">
+        <label>gxde::roller::TranslationLoader</label>
+        <link refid="classgxde_1_1roller_1_1TranslationLoader"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>QTranslator</label>
+      </node>
+      <node id="1">
+        <label>gxde::roller::TranslationLoader</label>
+        <link refid="classgxde_1_1roller_1_1TranslationLoader"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="src/translation_loader/translation_loader.h" line="45" column="1" bodyfile="src/translation_loader/translation_loader.h" bodystart="45" bodyend="70"/>
+    <listofallmembers>
+      <member refid="classgxde_1_1roller_1_1TranslationLoader_1ad931998bd91f658dc6835db9339038cf" prot="private" virt="non-virtual"><scope>gxde::roller::TranslationLoader</scope><name>current_lng_</name></member>
+      <member refid="classgxde_1_1roller_1_1TranslationLoader_1aa55f4128eba03942d510221e4db0f614" prot="private" virt="non-virtual"><scope>gxde::roller::TranslationLoader</scope><name>fallback_lng_</name></member>
+      <member refid="classgxde_1_1roller_1_1TranslationLoader_1a3a5e5f52a9925a3d74f2141370b75248" prot="private" virt="non-virtual"><scope>gxde::roller::TranslationLoader</scope><name>FindTranslation</name></member>
+      <member refid="classgxde_1_1roller_1_1TranslationLoader_1a472088fbfd74dd452f6798ed773ec811" prot="public" virt="non-virtual"><scope>gxde::roller::TranslationLoader</scope><name>GetLocaleDisplayName</name></member>
+      <member refid="classgxde_1_1roller_1_1TranslationLoader_1abe827a69ec77a0191e300dd68482a0da" prot="public" virt="non-virtual"><scope>gxde::roller::TranslationLoader</scope><name>GetLocaleSuffix</name></member>
+      <member refid="classgxde_1_1roller_1_1TranslationLoader_1ad25e739eae5c1473f6c4fd105b1b3115" prot="public" virt="non-virtual"><scope>gxde::roller::TranslationLoader</scope><name>GetTranslation</name></member>
+      <member refid="classgxde_1_1roller_1_1TranslationLoader_1a532588ecc7118293414f9074677d69c9" prot="public" virt="non-virtual"><scope>gxde::roller::TranslationLoader</scope><name>isEmpty</name></member>
+      <member refid="classgxde_1_1roller_1_1TranslationLoader_1af232862e4cdb430b3fa23f2d1538629b" prot="private" virt="non-virtual"><scope>gxde::roller::TranslationLoader</scope><name>RecordCurrentLanguage</name></member>
+      <member refid="classgxde_1_1roller_1_1TranslationLoader_1a7384ceb0d837d1bfd3e472b650b54dc6" prot="public" virt="non-virtual"><scope>gxde::roller::TranslationLoader</scope><name>Tr</name></member>
+      <member refid="classgxde_1_1roller_1_1TranslationLoader_1a102c5b37bda75ccc28ea72d95f70afab" prot="public" virt="non-virtual"><scope>gxde::roller::TranslationLoader</scope><name>translate</name></member>
+      <member refid="classgxde_1_1roller_1_1TranslationLoader_1a1604504ef723531518cc7407aafc167c" prot="private" virt="non-virtual"><scope>gxde::roller::TranslationLoader</scope><name>translation_</name></member>
+      <member refid="classgxde_1_1roller_1_1TranslationLoader_1ae2753eb377529fdbce65361f4ca67570" prot="public" virt="non-virtual"><scope>gxde::roller::TranslationLoader</scope><name>TranslationLoader</name></member>
+      <member refid="classgxde_1_1roller_1_1TranslationLoader_1aa65923c9d4cad227790eb51037335246" prot="public" virt="non-virtual"><scope>gxde::roller::TranslationLoader</scope><name>~TranslationLoader</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

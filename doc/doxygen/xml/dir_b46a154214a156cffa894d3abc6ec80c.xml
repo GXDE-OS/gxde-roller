@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.18.0" xml:lang="en-US">
+  <compounddef id="dir_b46a154214a156cffa894d3abc6ec80c" kind="dir">
+    <compoundname>src/archive_backend/archive_backend_factory</compoundname>
+    <innerfile refid="archive__backend__factory_8cc">archive_backend_factory.cc</innerfile>
+    <innerfile refid="archive__backend__factory_8h">archive_backend_factory.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/archive_backend/archive_backend_factory/"/>
+  </compounddef>
+</doxygen>
